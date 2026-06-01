@@ -95,43 +95,48 @@ export default function Tube({
           {/* Glass Specular Reflection Highlight Line */}
           <View style={styles.glassReflection} />
           
-          {/* Flex column bottom-aligned holding our fluid stack */}
-          <View style={styles.fluidStack}>
-            {tubeData.map((color, index) => {
-              // Special flags to trigger shrinking/growing pour animations
-              const isFromTube = activePourFromId === id;
-              const isToTube = activePourToId === id;
-              
-              const isTopBlock = index === tubeData.length - 1;
-              const isBottomBlock = index === 0;
+            <View style={styles.fluidStack}>
+              {tubeData.map((color, index) => {
+                // Special flags to trigger shrinking/growing pour animations
+                const isFromTube = activePourFromId === id;
+                // If it is the source tube, any block in the top 'pourAmount' should shrink
+                const isTopBlockForShrink = index >= tubeData.length - pourAmount;
+                const isBottomBlock = index === 0;
 
-              // Animate pour height changes
-              let animatePour = false;
-              let isShrinking = false;
+                // Animate pour height changes
+                let animatePour = false;
+                let isShrinking = false;
 
-              if (isFromTube && isTopBlock) {
-                // If we are pouring from this tube, top blocks shrink
-                // We mark it to shrink if the anim is active
-                animatePour = true;
-                isShrinking = true;
-              } else if (isToTube && isTopBlock) {
-                // If we are pouring into this tube, the newly added top block grows
-                animatePour = true;
-                isShrinking = false;
-              }
+                if (isFromTube && isTopBlockForShrink) {
+                  // If we are pouring from this tube, top blocks shrink
+                  animatePour = true;
+                  isShrinking = true;
+                }
 
-              return (
+                return (
+                  <WaterBlock
+                    key={`${index}-${color}`}
+                    color={color}
+                    isBottom={isBottomBlock}
+                    isTop={index === tubeData.length - 1}
+                    animatePour={animatePour}
+                    isShrinking={isShrinking}
+                  />
+                );
+              })}
+
+              {/* Fake blocks for pouring in! */}
+              {activePourToId === id && pourColor ? Array.from({ length: pourAmount }).map((_, i) => (
                 <WaterBlock
-                  key={`${index}-${color}`}
-                  color={color}
-                  isBottom={isBottomBlock}
-                  isTop={isTopBlock}
-                  animatePour={animatePour}
-                  isShrinking={isShrinking}
+                  key={`pouring-block-${i}`}
+                  color={pourColor}
+                  isBottom={tubeData.length === 0 && i === 0}
+                  isTop={i === pourAmount - 1}
+                  animatePour={true}
+                  isShrinking={false}
                 />
-              );
-            })}
-          </View>
+              )) : null}
+            </View>
         </View>
 
         {/* Beaker Measurements tick marks */}

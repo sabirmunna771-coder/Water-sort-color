@@ -3,10 +3,9 @@ import {
   StyleSheet, 
   Text, 
   View, 
-  TouchableOpacity, 
-  SafeAreaView, 
-  Alert 
+  TouchableOpacity 
 } from 'react-native';
+import { SafeAreaView } from 'react-native-safe-area-context';
 import { LinearGradient } from 'expo-linear-gradient';
 import { Ionicons } from '@expo/vector-icons';
 import Animated, { 
@@ -31,7 +30,13 @@ export default function GameScreen({
   onLevelComplete, // callback to save progress and update highestUnlockedLevel
   soundEnabled,
   hapticsEnabled,
-  onNextLevelSelect
+  onNextLevelSelect,
+  // ─── Audio props from useGameAudio (mounted in App.js) ────────────────────
+  isMuted,
+  onToggleMute,
+  playPourSound,
+  playErrorSound,
+  playWinSound,
 }) {
   // Find current level configurations
   const levelConfig = LEVELS.find(l => l.id === levelId) || LEVELS[0];
@@ -53,11 +58,21 @@ export default function GameScreen({
   // Lock interactions during pouring transitions
   const isPouringActive = useRef(false);
 
-  // Shared values representing X, Y translation and Z rotation for up to 12 tubes
-  // We allocate static arrays of shared values at compilation time to avoid calling dynamic hooks
-  const animTranslateXArray = useRef(Array.from({ length: MAX_SUPPORTED_TUBES }, () => useSharedValue(0))).current;
-  const animTranslateYArray = useRef(Array.from({ length: MAX_SUPPORTED_TUBES }, () => useSharedValue(0))).current;
-  const animRotateArray = useRef(Array.from({ length: MAX_SUPPORTED_TUBES }, () => useSharedValue(0))).current;
+  // Explicitly allocate hooks to strictly obey the Rules of Hooks.
+  const tx0 = useSharedValue(0); const tx1 = useSharedValue(0); const tx2 = useSharedValue(0); const tx3 = useSharedValue(0);
+  const tx4 = useSharedValue(0); const tx5 = useSharedValue(0); const tx6 = useSharedValue(0); const tx7 = useSharedValue(0);
+  const tx8 = useSharedValue(0); const tx9 = useSharedValue(0); const tx10 = useSharedValue(0); const tx11 = useSharedValue(0);
+  const animTranslateXArray = [tx0, tx1, tx2, tx3, tx4, tx5, tx6, tx7, tx8, tx9, tx10, tx11];
+
+  const ty0 = useSharedValue(0); const ty1 = useSharedValue(0); const ty2 = useSharedValue(0); const ty3 = useSharedValue(0);
+  const ty4 = useSharedValue(0); const ty5 = useSharedValue(0); const ty6 = useSharedValue(0); const ty7 = useSharedValue(0);
+  const ty8 = useSharedValue(0); const ty9 = useSharedValue(0); const ty10 = useSharedValue(0); const ty11 = useSharedValue(0);
+  const animTranslateYArray = [ty0, ty1, ty2, ty3, ty4, ty5, ty6, ty7, ty8, ty9, ty10, ty11];
+
+  const r0 = useSharedValue(0); const r1 = useSharedValue(0); const r2 = useSharedValue(0); const r3 = useSharedValue(0);
+  const r4 = useSharedValue(0); const r5 = useSharedValue(0); const r6 = useSharedValue(0); const r7 = useSharedValue(0);
+  const r8 = useSharedValue(0); const r9 = useSharedValue(0); const r10 = useSharedValue(0); const r11 = useSharedValue(0);
+  const animRotateArray = [r0, r1, r2, r3, r4, r5, r6, r7, r8, r9, r10, r11];
 
   // Initialize Board State
   useEffect(() => {
@@ -128,12 +143,16 @@ export default function GameScreen({
     const fromPosY = fromCoords.row * 195;
     const toPosY = toCoords.row * 195;
 
-    const deltaX = toPosX - fromPosX;
+    const deltaX_base = toPosX - fromPosX;
+    const rotationDirection = deltaX_base >= 0 ? 80 : -80;
     
-    // Source tube hovers slightly above target tube lips to execute the tilt
-    const deltaY = toPosY - fromPosY - 25; 
+    // Shift the source tube so its tilted lip aligns with the target tube's center
+    const deltaX = deltaX_base - (rotationDirection > 0 ? 95 : -95);
+    
+    // Hover the center of the source tube far above the target tube so the lips align nicely
+    const deltaY = toPosY - fromPosY - 127; 
 
-    return { deltaX, deltaY };
+    return { deltaX, deltaY, rotationDirection };
   };
 
   const handleTubePress = (tubeIdx) => {
@@ -166,32 +185,31 @@ export default function GameScreen({
         isPouringActive.current = true;
         
         // Calculate physics translations
-        const { deltaX, deltaY } = getRelativeOffsets(fromIdx, toIdx);
+        const { deltaX, deltaY, rotationDirection } = getRelativeOffsets(fromIdx, toIdx);
         const { color, amount } = getPourDetails(board[fromIdx], board[toIdx]);
 
         // Record history snapshot before the pour
         setHistory(recordMove(history, board));
 
-        // Start animating liquid flows state immediately
-        setActivePourFromId(fromIdx);
-        setActivePourToId(toIdx);
-        setPourColor(color);
-        setPourAmount(amount);
+        // Stage 1: Move source tube horizontally and tilt it (200ms)
+        animTranslateXArray[fromIdx].value = withTiming(deltaX, { duration: 200 });
+        animTranslateYArray[fromIdx].value = withTiming(deltaY, { duration: 200 });
+        animRotateArray[fromIdx].value = withTiming(rotationDirection, { duration: 200 });
 
-        // Stage 1: Move source tube horizontally and tilt it (320ms)
-        const rotationDirection = deltaX > 0 ? 80 : -80;
-        
-        animTranslateXArray[fromIdx].value = withTiming(deltaX, { duration: 340 });
-        animTranslateYArray[fromIdx].value = withTiming(deltaY, { duration: 340 });
-        animRotateArray[fromIdx].value = withTiming(rotationDirection, { duration: 340 });
-
-        // Trigger gentle pour vibration
+        // Trigger gentle pour sound + vibration when tube reaches tilt position
         setTimeout(() => {
-          triggerHaptic(Haptics.ImpactFeedbackStyle.Light);
-        }, 150);
+          if (playPourSound) playPourSound();
+          else triggerHaptic(Haptics.ImpactFeedbackStyle.Light);
+          
+          // Start animating liquid flows state immediately after tilt
+          setActivePourFromId(fromIdx);
+          setActivePourToId(toIdx);
+          setPourColor(color);
+          setPourAmount(amount);
+        }, 200);
 
-        // Stage 2: Liquid shrinking/growing animation runs internally (takes 400ms)
-        // Stage 3: Complete pouring, update React state (after 450ms)
+        // Stage 2: Liquid shrinking/growing animation runs internally (takes 250ms)
+        // Stage 3: Complete pouring, update React state (after 250ms of pouring)
         setTimeout(() => {
           const { nextFromTube, nextToTube } = pourWater(board[fromIdx], board[toIdx]);
           
@@ -205,7 +223,9 @@ export default function GameScreen({
             if (win) {
               setTimeout(() => {
                 setShowVictory(true);
-                triggerVictoryHaptic();
+                // Haptic handled inside playWinSound; call it here
+                if (playWinSound) playWinSound();
+                else triggerVictoryHaptic();
                 onLevelComplete(levelId, movesCount + 1);
               }, 400);
             } else {
@@ -221,10 +241,10 @@ export default function GameScreen({
           setPourColor(null);
           setPourAmount(0);
 
-          // Animate source tube back to original home coordinate (300ms)
-          animTranslateXArray[fromIdx].value = withTiming(0, { duration: 300 });
-          animTranslateYArray[fromIdx].value = withTiming(0, { duration: 300 });
-          animRotateArray[fromIdx].value = withTiming(0, { duration: 300 });
+          // Animate source tube back to original home coordinate (200ms)
+          animTranslateXArray[fromIdx].value = withTiming(0, { duration: 200 });
+          animTranslateYArray[fromIdx].value = withTiming(0, { duration: 200 });
+          animRotateArray[fromIdx].value = withTiming(0, { duration: 200 });
 
           setSelectedTubeId(null);
           setMovesCount(prev => prev + 1);
@@ -232,18 +252,19 @@ export default function GameScreen({
           // Release active lock after physics return completes
           setTimeout(() => {
             isPouringActive.current = false;
-          }, 310);
+          }, 210);
 
-        }, 450);
+        }, 200 + 250);
 
       } else {
-        // Invalid Pour -> UX Shift selection to the new tube if it has liquid, otherwise deselect
+        // Invalid Pour → play error sound; shift selection or deselect
+        if (playErrorSound) playErrorSound();
+        else triggerHaptic(Haptics.ImpactFeedbackStyle.Light);
+
         if (board[toIdx].length > 0) {
           setSelectedTubeId(toIdx);
-          triggerHaptic(Haptics.ImpactFeedbackStyle.Light);
         } else {
           setSelectedTubeId(null);
-          triggerHaptic(Haptics.ImpactFeedbackStyle.Light);
         }
       }
     }
@@ -302,9 +323,25 @@ export default function GameScreen({
           <Text style={styles.diffText}>{levelConfig.difficulty}</Text>
         </View>
 
-        <TouchableOpacity onPress={resetLevel} activeOpacity={0.7} style={styles.resetBtn}>
-          <Ionicons name="refresh" size={20} color="#FFF" />
-        </TouchableOpacity>
+        {/* Right-side header controls: Mute + Reset */}
+        <View style={styles.headerRight}>
+          <TouchableOpacity
+            onPress={onToggleMute}
+            activeOpacity={0.7}
+            style={styles.muteBtn}
+            accessibilityLabel={isMuted ? 'Unmute audio' : 'Mute audio'}
+          >
+            <Ionicons
+              name={isMuted ? 'volume-mute' : 'volume-high'}
+              size={18}
+              color={isMuted ? 'rgba(255,255,255,0.35)' : '#FFF'}
+            />
+          </TouchableOpacity>
+
+          <TouchableOpacity onPress={resetLevel} activeOpacity={0.7} style={styles.resetBtn}>
+            <Ionicons name="refresh" size={20} color="#FFF" />
+          </TouchableOpacity>
+        </View>
       </View>
 
       {/* Main Board Grid Panel */}
@@ -425,6 +462,21 @@ const styles = StyleSheet.create({
     width: 44,
     height: 44,
     borderRadius: 14,
+    backgroundColor: COLORS.glassBg,
+    borderColor: COLORS.glassBorder,
+    borderWidth: 1,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  headerRight: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 8,
+  },
+  muteBtn: {
+    width: 36,
+    height: 36,
+    borderRadius: 11,
     backgroundColor: COLORS.glassBg,
     borderColor: COLORS.glassBorder,
     borderWidth: 1,

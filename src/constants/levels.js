@@ -9,212 +9,6149 @@
 
 export const LEVELS = [
   {
-    id: 1,
-    name: "Level 1",
-    difficulty: "Easy",
-    optimalMoves: 3,
-    tubes: [
-      ["red", "blue", "red", "blue"],
-      ["blue", "red", "blue", "red"],
+    "id": 1,
+    "name": "Level 1",
+    "difficulty": "Easy",
+    "optimalMoves": 3,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
       []
     ]
   },
   {
-    id: 2,
-    name: "Level 2",
-    difficulty: "Easy",
-    optimalMoves: 4,
-    tubes: [
-      ["blue", "blue", "red", "red"],
-      ["red", "red", "blue", "blue"],
+    "id": 2,
+    "name": "Level 2",
+    "difficulty": "Easy",
+    "optimalMoves": 4,
+    "tubes": [
+      [
+        "blue",
+        "blue",
+        "red",
+        "red"
+      ],
+      [
+        "red",
+        "red",
+        "blue",
+        "blue"
+      ],
       []
     ]
   },
   {
-    id: 3,
-    name: "Level 3",
-    difficulty: "Easy",
-    optimalMoves: 6,
-    tubes: [
-      ["green", "red", "green", "red"],
-      ["red", "green", "red", "green"],
+    "id": 3,
+    "name": "Level 3",
+    "difficulty": "Easy",
+    "optimalMoves": 6,
+    "tubes": [
+      [
+        "green",
+        "red",
+        "green",
+        "red"
+      ],
+      [
+        "red",
+        "green",
+        "red",
+        "green"
+      ],
       []
     ]
   },
   {
-    id: 4,
-    name: "Level 4",
-    difficulty: "Medium",
-    optimalMoves: 9,
-    tubes: [
-      ["red", "blue", "green", "red"],
-      ["green", "blue", "red", "green"],
-      ["blue", "green", "blue", "red"],
+    "id": 4,
+    "name": "Level 4",
+    "difficulty": "Medium",
+    "optimalMoves": 9,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "green",
+        "red"
+      ],
+      [
+        "green",
+        "blue",
+        "red",
+        "green"
+      ],
+      [
+        "blue",
+        "green",
+        "blue",
+        "red"
+      ],
       [],
       []
     ]
   },
   {
-    id: 5,
-    name: "Level 5",
-    difficulty: "Medium",
-    optimalMoves: 12,
-    tubes: [
-      ["blue", "yellow", "blue", "yellow"],
-      ["yellow", "blue", "yellow", "blue"],
-      ["red", "red", "red", "red"],
+    "id": 5,
+    "name": "Level 5",
+    "difficulty": "Medium",
+    "optimalMoves": 12,
+    "tubes": [
+      [
+        "blue",
+        "yellow",
+        "blue",
+        "yellow"
+      ],
+      [
+        "yellow",
+        "blue",
+        "yellow",
+        "blue"
+      ],
+      [
+        "red",
+        "red",
+        "red",
+        "red"
+      ],
       []
     ]
   },
   {
-    id: 6,
-    name: "Level 6",
-    difficulty: "Medium",
-    optimalMoves: 14,
-    tubes: [
-      ["red", "blue", "yellow", "green"],
-      ["yellow", "green", "blue", "red"],
-      ["green", "red", "green", "blue"],
-      ["blue", "yellow", "red", "yellow"],
+    "id": 6,
+    "name": "Level 6",
+    "difficulty": "Medium",
+    "optimalMoves": 14,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "yellow",
+        "green"
+      ],
+      [
+        "yellow",
+        "green",
+        "blue",
+        "red"
+      ],
+      [
+        "green",
+        "red",
+        "green",
+        "blue"
+      ],
+      [
+        "blue",
+        "yellow",
+        "red",
+        "yellow"
+      ],
       [],
       []
     ]
   },
   {
-    id: 7,
-    name: "Level 7",
-    difficulty: "Medium",
-    optimalMoves: 16,
-    tubes: [
-      ["purple", "red", "purple", "red"],
-      ["red", "purple", "red", "purple"],
-      ["blue", "blue", "blue", "blue"],
+    "id": 7,
+    "name": "Level 7",
+    "difficulty": "Medium",
+    "optimalMoves": 16,
+    "tubes": [
+      [
+        "purple",
+        "red",
+        "purple",
+        "red"
+      ],
+      [
+        "red",
+        "purple",
+        "red",
+        "purple"
+      ],
+      [
+        "blue",
+        "blue",
+        "blue",
+        "blue"
+      ],
       [],
       []
     ]
   },
   {
-    id: 8,
-    name: "Level 8",
-    difficulty: "Hard",
-    optimalMoves: 22,
-    tubes: [
-      ["purple", "yellow", "green", "blue"],
-      ["blue", "purple", "yellow", "green"],
-      ["green", "blue", "purple", "yellow"],
-      ["yellow", "green", "blue", "purple"],
+    "id": 8,
+    "name": "Level 8",
+    "difficulty": "Hard",
+    "optimalMoves": 22,
+    "tubes": [
+      [
+        "purple",
+        "yellow",
+        "green",
+        "blue"
+      ],
+      [
+        "blue",
+        "purple",
+        "yellow",
+        "green"
+      ],
+      [
+        "green",
+        "blue",
+        "purple",
+        "yellow"
+      ],
+      [
+        "yellow",
+        "green",
+        "blue",
+        "purple"
+      ],
       [],
       []
     ]
   },
   {
-    id: 9,
-    name: "Level 9",
-    difficulty: "Hard",
-    optimalMoves: 24,
-    tubes: [
-      ["orange", "red", "orange", "blue"],
-      ["blue", "orange", "red", "blue"],
-      ["red", "blue", "orange", "red"],
+    "id": 9,
+    "name": "Level 9",
+    "difficulty": "Hard",
+    "optimalMoves": 24,
+    "tubes": [
+      [
+        "orange",
+        "red",
+        "orange",
+        "blue"
+      ],
+      [
+        "blue",
+        "orange",
+        "red",
+        "blue"
+      ],
+      [
+        "red",
+        "blue",
+        "orange",
+        "red"
+      ],
       [],
       []
     ]
   },
   {
-    id: 10,
-    name: "Level 10",
-    difficulty: "Hard",
-    optimalMoves: 28,
-    tubes: [
-      ["pink", "orange", "pink", "orange"],
-      ["orange", "pink", "orange", "pink"],
-      ["green", "green", "green", "green"],
-      ["blue", "blue", "blue", "blue"],
+    "id": 10,
+    "name": "Level 10",
+    "difficulty": "Hard",
+    "optimalMoves": 106,
+    "tubes": [
+      [
+        "yellow",
+        "yellow",
+        "yellow",
+        "yellow"
+      ],
+      [
+        "blue",
+        "blue",
+        "blue",
+        "blue"
+      ],
+      [
+        "green",
+        "green",
+        "green",
+        "green"
+      ],
+      [
+        "red",
+        "red",
+        "red"
+      ],
+      [
+        "purple",
+        "purple",
+        "purple",
+        "purple"
+      ],
       [],
+      [
+        "pink",
+        "pink",
+        "pink",
+        "pink"
+      ],
+      [
+        "red"
+      ],
+      [
+        "orange",
+        "orange",
+        "orange",
+        "orange"
+      ]
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Level 11",
+    "difficulty": "Hard",
+    "optimalMoves": 134,
+    "tubes": [
+      [
+        "blue",
+        "blue",
+        "blue",
+        "green"
+      ],
+      [
+        "blue",
+        "orange",
+        "pink"
+      ],
+      [
+        "green",
+        "green",
+        "red",
+        "pink"
+      ],
+      [
+        "yellow",
+        "yellow",
+        "yellow",
+        "purple"
+      ],
+      [
+        "purple",
+        "purple",
+        "yellow",
+        "pink"
+      ],
+      [
+        "red",
+        "red",
+        "purple",
+        "red"
+      ],
+      [
+        "pink"
+      ],
+      [],
+      [
+        "orange",
+        "orange",
+        "green",
+        "orange"
+      ]
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Level 12",
+    "difficulty": "Hard",
+    "optimalMoves": 138,
+    "tubes": [
+      [
+        "red",
+        "yellow",
+        "red",
+        "green"
+      ],
+      [
+        "orange",
+        "orange",
+        "orange",
+        "green"
+      ],
+      [],
+      [
+        "yellow",
+        "red",
+        "blue",
+        "red"
+      ],
+      [
+        "purple",
+        "purple",
+        "blue",
+        "green"
+      ],
+      [],
+      [
+        "yellow",
+        "yellow",
+        "blue",
+        "green"
+      ],
+      [
+        "purple",
+        "purple",
+        "blue",
+        "orange"
+      ]
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Level 13",
+    "difficulty": "Hard",
+    "optimalMoves": 142,
+    "tubes": [
+      [
+        "red",
+        "yellow"
+      ],
+      [
+        "blue",
+        "blue",
+        "green",
+        "red"
+      ],
+      [
+        "orange",
+        "blue",
+        "blue",
+        "purple"
+      ],
+      [],
+      [
+        "green",
+        "green",
+        "green",
+        "yellow"
+      ],
+      [
+        "orange",
+        "orange",
+        "orange",
+        "purple"
+      ],
+      [
+        "purple",
+        "red",
+        "yellow"
+      ],
+      [
+        "purple",
+        "red",
+        "yellow"
+      ]
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Level 14",
+    "difficulty": "Hard",
+    "optimalMoves": 146,
+    "tubes": [
+      [
+        "red"
+      ],
+      [
+        "red"
+      ],
+      [
+        "green",
+        "green",
+        "green",
+        "blue"
+      ],
+      [
+        "yellow",
+        "blue",
+        "red"
+      ],
+      [
+        "purple",
+        "purple",
+        "red"
+      ],
+      [
+        "orange",
+        "orange",
+        "orange",
+        "green"
+      ],
+      [
+        "yellow",
+        "yellow",
+        "yellow",
+        "blue"
+      ],
+      [
+        "purple",
+        "purple",
+        "orange",
+        "blue"
+      ]
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Level 15",
+    "difficulty": "Hard",
+    "optimalMoves": 150,
+    "tubes": [
+      [
+        "yellow",
+        "green",
+        "orange",
+        "purple"
+      ],
+      [
+        "blue",
+        "green",
+        "purple",
+        "red"
+      ],
+      [
+        "green",
+        "orange",
+        "red"
+      ],
+      [
+        "yellow",
+        "yellow",
+        "yellow",
+        "purple"
+      ],
+      [
+        "red"
+      ],
+      [
+        "orange",
+        "green",
+        "red",
+        "purple"
+      ],
+      [],
+      [
+        "blue",
+        "blue",
+        "blue",
+        "orange"
+      ]
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Level 16",
+    "difficulty": "Hard",
+    "optimalMoves": 154,
+    "tubes": [
+      [
+        "green",
+        "green",
+        "red",
+        "pink"
+      ],
+      [
+        "blue",
+        "blue",
+        "red",
+        "pink"
+      ],
+      [
+        "green",
+        "blue"
+      ],
+      [
+        "yellow",
+        "yellow",
+        "yellow",
+        "pink"
+      ],
+      [
+        "purple",
+        "purple",
+        "red",
+        "blue"
+      ],
+      [
+        "orange",
+        "red"
+      ],
+      [],
+      [
+        "orange",
+        "orange",
+        "orange",
+        "green"
+      ],
+      [
+        "purple",
+        "purple",
+        "yellow",
+        "pink"
+      ]
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Level 17",
+    "difficulty": "Hard",
+    "optimalMoves": 158,
+    "tubes": [
+      [
+        "green",
+        "green",
+        "green",
+        "blue"
+      ],
+      [],
+      [
+        "orange",
+        "orange",
+        "yellow",
+        "blue"
+      ],
+      [],
+      [
+        "purple",
+        "yellow",
+        "yellow",
+        "blue"
+      ],
+      [
+        "orange",
+        "orange",
+        "red",
+        "green"
+      ],
+      [
+        "red",
+        "purple",
+        "purple",
+        "blue"
+      ],
+      [
+        "red",
+        "red",
+        "purple",
+        "yellow"
+      ]
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Level 18",
+    "difficulty": "Hard",
+    "optimalMoves": 162,
+    "tubes": [
+      [
+        "red",
+        "red",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "orange",
+        "orange",
+        "yellow"
+      ],
+      [
+        "green",
+        "green",
+        "green",
+        "blue"
+      ],
+      [
+        "yellow",
+        "green",
+        "blue"
+      ],
+      [
+        "purple",
+        "yellow"
+      ],
+      [
+        "orange",
+        "orange",
+        "yellow"
+      ],
+      [
+        "purple",
+        "purple",
+        "purple",
+        "red"
+      ],
       []
     ]
   },
   {
-    id: 11,
-    name: "Level 11",
-    difficulty: "Hard",
-    optimalMoves: 32,
-    tubes: [
-      ["red", "green", "blue", "yellow"],
-      ["purple", "orange", "pink", "red"],
-      ["green", "blue", "yellow", "purple"],
-      ["orange", "pink", "red", "green"],
-      ["blue", "yellow", "purple", "orange"],
-      ["pink", "purple", "pink", "yellow"],
+    "id": 19,
+    "name": "Level 19",
+    "difficulty": "Hard",
+    "optimalMoves": 166,
+    "tubes": [
+      [
+        "red",
+        "red",
+        "red",
+        "pink"
+      ],
+      [
+        "blue",
+        "blue",
+        "orange",
+        "pink"
+      ],
+      [
+        "green",
+        "green",
+        "purple"
+      ],
+      [
+        "yellow",
+        "yellow",
+        "pink",
+        "blue"
+      ],
       [],
+      [
+        "purple",
+        "green",
+        "purple"
+      ],
+      [
+        "orange",
+        "orange",
+        "green",
+        "purple"
+      ],
+      [
+        "yellow",
+        "yellow",
+        "red",
+        "orange"
+      ],
+      [
+        "pink",
+        "blue"
+      ]
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Level 20",
+    "difficulty": "Hard",
+    "optimalMoves": 170,
+    "tubes": [
+      [
+        "green",
+        "orange",
+        "orange",
+        "green"
+      ],
+      [
+        "yellow",
+        "red",
+        "orange"
+      ],
+      [
+        "orange",
+        "red"
+      ],
+      [
+        "yellow",
+        "yellow",
+        "purple",
+        "green"
+      ],
+      [
+        "purple",
+        "purple",
+        "red"
+      ],
+      [],
+      [
+        "red",
+        "purple",
+        "green",
+        "blue"
+      ],
+      [
+        "blue",
+        "blue",
+        "blue",
+        "yellow"
+      ]
+    ]
+  },
+  {
+    "id": 21,
+    "name": "Level 21",
+    "difficulty": "Hard",
+    "optimalMoves": 174,
+    "tubes": [
+      [
+        "red",
+        "red",
+        "red",
+        "orange"
+      ],
+      [
+        "blue",
+        "blue",
+        "orange",
+        "yellow"
+      ],
+      [
+        "green",
+        "red",
+        "yellow"
+      ],
+      [
+        "blue",
+        "blue",
+        "purple",
+        "orange"
+      ],
+      [
+        "purple",
+        "orange",
+        "purple"
+      ],
+      [],
+      [
+        "green",
+        "green",
+        "green",
+        "yellow"
+      ],
+      [
+        "yellow",
+        "purple"
+      ]
+    ]
+  },
+  {
+    "id": 22,
+    "name": "Level 22",
+    "difficulty": "Hard",
+    "optimalMoves": 178,
+    "tubes": [
+      [
+        "red",
+        "red",
+        "red",
+        "yellow"
+      ],
+      [
+        "red",
+        "purple",
+        "purple",
+        "orange"
+      ],
+      [],
+      [
+        "yellow",
+        "blue",
+        "pink"
+      ],
+      [
+        "purple",
+        "purple",
+        "blue",
+        "green"
+      ],
+      [
+        "orange",
+        "yellow",
+        "green",
+        "pink"
+      ],
+      [
+        "green",
+        "pink"
+      ],
+      [
+        "blue",
+        "yellow",
+        "blue",
+        "pink"
+      ],
+      [
+        "orange",
+        "orange",
+        "green"
+      ]
+    ]
+  },
+  {
+    "id": 23,
+    "name": "Level 23",
+    "difficulty": "Hard",
+    "optimalMoves": 182,
+    "tubes": [
+      [
+        "red",
+        "red",
+        "red",
+        "pink"
+      ],
+      [
+        "blue"
+      ],
+      [
+        "green",
+        "green",
+        "green",
+        "orange"
+      ],
+      [
+        "yellow",
+        "yellow",
+        "green",
+        "orange"
+      ],
+      [
+        "purple",
+        "purple",
+        "red",
+        "yellow"
+      ],
+      [
+        "orange",
+        "orange",
+        "yellow",
+        "pink"
+      ],
+      [
+        "pink",
+        "blue"
+      ],
+      [
+        "blue"
+      ],
+      [
+        "purple",
+        "purple",
+        "pink",
+        "blue"
+      ]
+    ]
+  },
+  {
+    "id": 24,
+    "name": "Level 24",
+    "difficulty": "Hard",
+    "optimalMoves": 186,
+    "tubes": [
+      [
+        "red",
+        "green"
+      ],
+      [
+        "red",
+        "red",
+        "green"
+      ],
+      [
+        "green",
+        "blue"
+      ],
+      [
+        "purple",
+        "purple",
+        "orange"
+      ],
+      [
+        "purple",
+        "purple",
+        "red",
+        "orange"
+      ],
+      [
+        "yellow",
+        "blue"
+      ],
+      [
+        "yellow",
+        "yellow",
+        "yellow",
+        "blue"
+      ],
+      [
+        "orange",
+        "orange",
+        "blue",
+        "green"
+      ]
+    ]
+  },
+  {
+    "id": 25,
+    "name": "Level 25",
+    "difficulty": "Hard",
+    "optimalMoves": 190,
+    "tubes": [
+      [
+        "red",
+        "red",
+        "purple",
+        "yellow"
+      ],
+      [
+        "blue",
+        "green",
+        "green",
+        "blue"
+      ],
+      [
+        "green",
+        "yellow"
+      ],
+      [],
+      [
+        "purple",
+        "blue",
+        "blue",
+        "purple"
+      ],
+      [
+        "orange",
+        "orange",
+        "green",
+        "purple"
+      ],
+      [
+        "orange",
+        "orange",
+        "red",
+        "yellow"
+      ],
+      [
+        "red",
+        "yellow"
+      ]
+    ]
+  },
+  {
+    "id": 26,
+    "name": "Level 26",
+    "difficulty": "Expert",
+    "optimalMoves": 334,
+    "tubes": [
+      [
+        "red",
+        "red",
+        "purple"
+      ],
+      [
+        "blue",
+        "blue",
+        "orange",
+        "purple"
+      ],
+      [
+        "green",
+        "green",
+        "green",
+        "red"
+      ],
+      [
+        "blue",
+        "yellow"
+      ],
+      [],
+      [
+        "orange",
+        "orange",
+        "brown",
+        "purple"
+      ],
+      [
+        "pink",
+        "pink",
+        "pink",
+        "red"
+      ],
+      [
+        "teal",
+        "teal",
+        "blue"
+      ],
+      [
+        "brown",
+        "brown",
+        "brown",
+        "orange"
+      ],
+      [
+        "yellow",
+        "yellow",
+        "yellow",
+        "purple"
+      ],
+      [
+        "green",
+        "teal",
+        "teal",
+        "pink"
+      ]
+    ]
+  },
+  {
+    "id": 27,
+    "name": "Level 27",
+    "difficulty": "Expert",
+    "optimalMoves": 339,
+    "tubes": [
+      [
+        "green",
+        "green",
+        "orange"
+      ],
+      [
+        "blue",
+        "brown",
+        "orange"
+      ],
+      [
+        "red",
+        "brown",
+        "teal",
+        "green"
+      ],
+      [
+        "yellow",
+        "purple",
+        "purple",
+        "teal"
+      ],
+      [
+        "purple",
+        "red",
+        "red",
+        "pink"
+      ],
+      [
+        "pink",
+        "brown",
+        "green"
+      ],
+      [
+        "pink",
+        "pink",
+        "teal",
+        "blue"
+      ],
+      [
+        "teal",
+        "orange"
+      ],
+      [
+        "orange",
+        "blue"
+      ],
+      [
+        "yellow",
+        "yellow",
+        "yellow",
+        "purple"
+      ],
+      [
+        "red",
+        "brown",
+        "blue"
+      ]
+    ]
+  },
+  {
+    "id": 28,
+    "name": "Level 28",
+    "difficulty": "Expert",
+    "optimalMoves": 344,
+    "tubes": [
+      [
+        "red",
+        "red",
+        "red",
+        "orange"
+      ],
+      [
+        "purple",
+        "purple",
+        "blue"
+      ],
+      [
+        "green",
+        "green",
+        "teal",
+        "yellow"
+      ],
+      [
+        "red",
+        "blue",
+        "purple"
+      ],
+      [],
+      [
+        "orange",
+        "orange",
+        "blue"
+      ],
+      [
+        "pink",
+        "teal",
+        "teal",
+        "green"
+      ],
+      [
+        "teal",
+        "yellow",
+        "blue"
+      ],
+      [
+        "brown",
+        "brown",
+        "orange",
+        "yellow"
+      ],
+      [
+        "pink",
+        "pink",
+        "pink",
+        "green"
+      ],
+      [
+        "brown",
+        "brown",
+        "yellow",
+        "purple"
+      ]
+    ]
+  },
+  {
+    "id": 29,
+    "name": "Level 29",
+    "difficulty": "Expert",
+    "optimalMoves": 349,
+    "tubes": [
+      [
+        "red",
+        "red",
+        "purple",
+        "teal"
+      ],
+      [
+        "blue",
+        "blue",
+        "blue",
+        "pink"
+      ],
+      [
+        "green",
+        "orange",
+        "yellow"
+      ],
+      [
+        "yellow",
+        "blue",
+        "orange"
+      ],
+      [
+        "purple",
+        "red",
+        "teal",
+        "orange"
+      ],
+      [
+        "green",
+        "green",
+        "purple",
+        "yellow"
+      ],
+      [
+        "pink",
+        "pink",
+        "pink",
+        "teal"
+      ],
+      [
+        "teal",
+        "red",
+        "orange",
+        "green"
+      ],
+      [
+        "purple",
+        "yellow"
+      ],
       []
     ]
   },
   {
-    id: 12,
-    name: "Level 12",
-    difficulty: "Hard",
-    optimalMoves: 34,
-    tubes: [
-      ["teal", "brown", "teal", "brown"],
-      ["brown", "teal", "brown", "teal"],
-      ["orange", "orange", "orange", "orange"],
-      ["purple", "purple", "purple", "purple"],
+    "id": 30,
+    "name": "Level 30",
+    "difficulty": "Expert",
+    "optimalMoves": 354,
+    "tubes": [
+      [
+        "red",
+        "pink",
+        "blue",
+        "purple"
+      ],
       [],
+      [
+        "green",
+        "blue",
+        "blue",
+        "red"
+      ],
+      [
+        "yellow",
+        "yellow",
+        "yellow",
+        "blue"
+      ],
+      [],
+      [
+        "orange",
+        "brown",
+        "brown",
+        "red"
+      ],
+      [
+        "pink",
+        "pink",
+        "pink",
+        "orange"
+      ],
+      [
+        "teal",
+        "teal",
+        "orange",
+        "purple"
+      ],
+      [
+        "brown",
+        "brown",
+        "green",
+        "purple"
+      ],
+      [
+        "orange",
+        "teal",
+        "teal",
+        "purple"
+      ],
+      [
+        "green",
+        "green",
+        "red",
+        "yellow"
+      ]
+    ]
+  },
+  {
+    "id": 31,
+    "name": "Level 31",
+    "difficulty": "Expert",
+    "optimalMoves": 358,
+    "tubes": [
+      [
+        "red",
+        "red",
+        "orange",
+        "teal"
+      ],
+      [
+        "green",
+        "green",
+        "pink"
+      ],
+      [
+        "red",
+        "red",
+        "yellow",
+        "orange"
+      ],
+      [
+        "yellow",
+        "yellow",
+        "orange",
+        "purple"
+      ],
+      [],
+      [
+        "green",
+        "blue",
+        "purple"
+      ],
+      [
+        "pink",
+        "pink",
+        "green",
+        "teal"
+      ],
+      [
+        "teal",
+        "purple"
+      ],
+      [
+        "blue",
+        "blue",
+        "blue",
+        "teal"
+      ],
+      [
+        "orange",
+        "yellow",
+        "pink",
+        "purple"
+      ]
+    ]
+  },
+  {
+    "id": 32,
+    "name": "Level 32",
+    "difficulty": "Expert",
+    "optimalMoves": 363,
+    "tubes": [
+      [],
+      [
+        "red"
+      ],
+      [
+        "green",
+        "green",
+        "teal",
+        "yellow"
+      ],
+      [
+        "yellow",
+        "yellow",
+        "red"
+      ],
+      [
+        "purple",
+        "purple",
+        "purple",
+        "teal"
+      ],
+      [
+        "blue",
+        "blue",
+        "blue",
+        "red"
+      ],
+      [
+        "pink",
+        "pink",
+        "orange",
+        "blue"
+      ],
+      [
+        "teal",
+        "pink",
+        "pink",
+        "red"
+      ],
+      [
+        "brown",
+        "green",
+        "green",
+        "purple"
+      ],
+      [
+        "orange",
+        "orange",
+        "orange",
+        "yellow"
+      ],
+      [
+        "brown",
+        "brown",
+        "brown",
+        "teal"
+      ]
+    ]
+  },
+  {
+    "id": 33,
+    "name": "Level 33",
+    "difficulty": "Expert",
+    "optimalMoves": 368,
+    "tubes": [
+      [],
+      [
+        "blue",
+        "red"
+      ],
+      [
+        "green",
+        "green",
+        "blue",
+        "red"
+      ],
+      [
+        "yellow",
+        "yellow",
+        "yellow",
+        "teal"
+      ],
+      [
+        "blue",
+        "red"
+      ],
+      [
+        "orange",
+        "orange",
+        "green",
+        "purple"
+      ],
+      [
+        "pink",
+        "pink",
+        "pink",
+        "green"
+      ],
+      [
+        "teal",
+        "teal",
+        "teal",
+        "pink"
+      ],
+      [
+        "orange",
+        "orange",
+        "yellow",
+        "purple"
+      ],
+      [
+        "purple",
+        "purple",
+        "blue",
+        "red"
+      ]
+    ]
+  },
+  {
+    "id": 34,
+    "name": "Level 34",
+    "difficulty": "Expert",
+    "optimalMoves": 373,
+    "tubes": [
+      [
+        "red",
+        "red",
+        "red",
+        "purple"
+      ],
+      [
+        "blue",
+        "blue",
+        "purple",
+        "green"
+      ],
+      [
+        "yellow"
+      ],
+      [
+        "yellow",
+        "yellow",
+        "purple",
+        "green"
+      ],
+      [
+        "purple",
+        "pink",
+        "red",
+        "teal"
+      ],
+      [
+        "orange",
+        "orange",
+        "teal",
+        "blue"
+      ],
+      [
+        "pink",
+        "pink",
+        "blue",
+        "green"
+      ],
+      [
+        "teal",
+        "teal",
+        "yellow"
+      ],
+      [
+        "orange",
+        "orange",
+        "pink",
+        "green"
+      ],
       []
     ]
   },
   {
-    id: 13,
-    name: "Level 13",
-    difficulty: "Expert",
-    optimalMoves: 40,
-    tubes: [
-      ["red", "blue", "green", "yellow"],
-      ["purple", "orange", "pink", "teal"],
-      ["lime", "red", "blue", "green"],
-      ["yellow", "purple", "orange", "pink"],
-      ["teal", "lime", "red", "blue"],
-      ["green", "yellow", "purple", "orange"],
-      ["pink", "teal", "lime", "lime"],
+    "id": 35,
+    "name": "Level 35",
+    "difficulty": "Expert",
+    "optimalMoves": 378,
+    "tubes": [
+      [
+        "yellow",
+        "purple",
+        "red",
+        "orange"
+      ],
+      [
+        "blue",
+        "blue",
+        "blue",
+        "teal"
+      ],
+      [
+        "green",
+        "green",
+        "red",
+        "orange"
+      ],
+      [
+        "yellow",
+        "yellow",
+        "green",
+        "pink"
+      ],
+      [
+        "purple",
+        "orange"
+      ],
       [],
+      [
+        "pink",
+        "pink",
+        "purple"
+      ],
+      [
+        "teal",
+        "teal",
+        "teal",
+        "red"
+      ],
+      [
+        "green",
+        "red",
+        "orange"
+      ],
+      [
+        "blue",
+        "pink",
+        "yellow",
+        "purple"
+      ]
+    ]
+  },
+  {
+    "id": 36,
+    "name": "Level 36",
+    "difficulty": "Expert",
+    "optimalMoves": 382,
+    "tubes": [
+      [
+        "red",
+        "red",
+        "pink"
+      ],
+      [
+        "green",
+        "orange",
+        "teal",
+        "yellow"
+      ],
+      [
+        "green",
+        "green",
+        "purple",
+        "pink"
+      ],
+      [
+        "yellow",
+        "yellow",
+        "yellow",
+        "purple"
+      ],
+      [
+        "purple",
+        "red",
+        "purple"
+      ],
+      [
+        "orange",
+        "orange",
+        "blue"
+      ],
+      [],
+      [
+        "teal",
+        "pink",
+        "orange",
+        "blue"
+      ],
+      [
+        "blue",
+        "blue",
+        "teal",
+        "red"
+      ],
+      [
+        "green",
+        "teal",
+        "pink"
+      ]
+    ]
+  },
+  {
+    "id": 37,
+    "name": "Level 37",
+    "difficulty": "Expert",
+    "optimalMoves": 387,
+    "tubes": [
+      [
+        "red",
+        "pink",
+        "orange"
+      ],
+      [
+        "blue",
+        "blue",
+        "purple"
+      ],
+      [
+        "green",
+        "green",
+        "teal",
+        "pink"
+      ],
+      [
+        "yellow",
+        "yellow",
+        "green",
+        "brown"
+      ],
+      [
+        "purple",
+        "orange",
+        "orange",
+        "red"
+      ],
+      [],
+      [
+        "pink",
+        "purple",
+        "orange"
+      ],
+      [
+        "teal",
+        "teal",
+        "green",
+        "pink"
+      ],
+      [
+        "brown",
+        "brown",
+        "brown",
+        "blue"
+      ],
+      [
+        "yellow",
+        "yellow",
+        "teal",
+        "blue"
+      ],
+      [
+        "red",
+        "red",
+        "purple"
+      ]
+    ]
+  },
+  {
+    "id": 38,
+    "name": "Level 38",
+    "difficulty": "Expert",
+    "optimalMoves": 392,
+    "tubes": [
+      [],
+      [
+        "blue",
+        "purple",
+        "red"
+      ],
+      [
+        "green",
+        "yellow",
+        "teal",
+        "brown"
+      ],
+      [
+        "yellow",
+        "yellow",
+        "yellow",
+        "pink"
+      ],
+      [
+        "purple",
+        "purple",
+        "blue",
+        "red"
+      ],
+      [
+        "orange",
+        "orange",
+        "green",
+        "red"
+      ],
+      [
+        "pink",
+        "pink",
+        "pink",
+        "blue"
+      ],
+      [
+        "teal",
+        "teal",
+        "teal",
+        "brown"
+      ],
+      [
+        "brown",
+        "brown",
+        "purple"
+      ],
+      [
+        "orange",
+        "green",
+        "red"
+      ],
+      [
+        "orange",
+        "blue",
+        "green"
+      ]
+    ]
+  },
+  {
+    "id": 39,
+    "name": "Level 39",
+    "difficulty": "Expert",
+    "optimalMoves": 397,
+    "tubes": [
+      [
+        "red",
+        "red",
+        "brown",
+        "green"
+      ],
+      [
+        "blue",
+        "green",
+        "pink",
+        "yellow"
+      ],
+      [
+        "green",
+        "purple",
+        "pink",
+        "teal"
+      ],
+      [
+        "yellow",
+        "teal",
+        "teal",
+        "green"
+      ],
+      [
+        "purple",
+        "purple",
+        "purple",
+        "blue"
+      ],
+      [
+        "orange",
+        "red",
+        "red",
+        "brown"
+      ],
+      [
+        "pink",
+        "pink",
+        "yellow"
+      ],
+      [
+        "orange",
+        "orange",
+        "orange",
+        "brown"
+      ],
+      [
+        "brown",
+        "yellow"
+      ],
+      [
+        "blue",
+        "blue",
+        "teal"
+      ],
       []
     ]
   },
   {
-    id: 14,
-    name: "Level 14",
-    difficulty: "Expert",
-    optimalMoves: 45,
-    tubes: [
-      ["brown", "lime", "teal", "pink"],
-      ["purple", "orange", "yellow", "green"],
-      ["blue", "red", "brown", "lime"],
-      ["teal", "pink", "purple", "orange"],
-      ["yellow", "green", "blue", "red"],
-      ["brown", "lime", "teal", "pink"],
-      ["purple", "orange", "yellow", "green"],
-      ["blue", "red", "blue", "red"],
+    "id": 40,
+    "name": "Level 40",
+    "difficulty": "Expert",
+    "optimalMoves": 402,
+    "tubes": [
+      [
+        "red",
+        "orange",
+        "teal",
+        "pink"
+      ],
+      [
+        "blue",
+        "blue",
+        "orange",
+        "brown"
+      ],
+      [
+        "green",
+        "green",
+        "green",
+        "purple"
+      ],
+      [
+        "yellow",
+        "yellow",
+        "yellow",
+        "pink"
+      ],
+      [
+        "purple",
+        "purple",
+        "green",
+        "red"
+      ],
+      [
+        "orange",
+        "orange",
+        "brown"
+      ],
       [],
-      []
+      [
+        "red",
+        "red",
+        "yellow",
+        "brown"
+      ],
+      [
+        "brown"
+      ],
+      [
+        "teal",
+        "teal",
+        "teal",
+        "pink"
+      ],
+      [
+        "blue",
+        "blue",
+        "purple",
+        "pink"
+      ]
     ]
   },
   {
-    id: 15,
-    name: "Level 15",
-    difficulty: "Expert",
-    optimalMoves: 50,
-    tubes: [
-      ["red", "blue", "green", "yellow"],
-      ["purple", "orange", "pink", "teal"],
-      ["brown", "lime", "red", "blue"],
-      ["green", "yellow", "purple", "orange"],
-      ["pink", "teal", "brown", "lime"],
-      ["red", "blue", "green", "yellow"],
-      ["purple", "orange", "pink", "teal"],
-      ["brown", "lime", "brown", "lime"],
+    "id": 41,
+    "name": "Level 41",
+    "difficulty": "Expert",
+    "optimalMoves": 406,
+    "tubes": [
+      [
+        "red",
+        "red",
+        "yellow",
+        "pink"
+      ],
       [],
-      []
+      [
+        "green",
+        "brown",
+        "teal",
+        "purple"
+      ],
+      [
+        "yellow",
+        "orange",
+        "orange",
+        "pink"
+      ],
+      [
+        "blue"
+      ],
+      [
+        "orange",
+        "purple",
+        "blue",
+        "purple"
+      ],
+      [
+        "pink",
+        "pink",
+        "orange",
+        "brown"
+      ],
+      [
+        "teal",
+        "teal",
+        "blue"
+      ],
+      [
+        "brown",
+        "teal",
+        "yellow",
+        "purple"
+      ],
+      [
+        "red",
+        "red",
+        "brown",
+        "blue"
+      ],
+      [
+        "green",
+        "green",
+        "green",
+        "yellow"
+      ]
+    ]
+  },
+  {
+    "id": 42,
+    "name": "Level 42",
+    "difficulty": "Expert",
+    "optimalMoves": 411,
+    "tubes": [
+      [
+        "red",
+        "pink",
+        "yellow"
+      ],
+      [
+        "blue",
+        "blue",
+        "purple",
+        "orange"
+      ],
+      [
+        "green",
+        "green",
+        "orange",
+        "yellow"
+      ],
+      [
+        "blue",
+        "blue",
+        "teal",
+        "red"
+      ],
+      [
+        "purple",
+        "purple",
+        "red",
+        "pink"
+      ],
+      [
+        "orange",
+        "yellow",
+        "red",
+        "pink"
+      ],
+      [
+        "pink",
+        "yellow"
+      ],
+      [
+        "teal",
+        "teal",
+        "teal",
+        "orange"
+      ],
+      [],
+      [
+        "green",
+        "green",
+        "purple"
+      ]
+    ]
+  },
+  {
+    "id": 43,
+    "name": "Level 43",
+    "difficulty": "Expert",
+    "optimalMoves": 416,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "blue",
+        "green"
+      ],
+      [
+        "red",
+        "red",
+        "teal",
+        "purple"
+      ],
+      [],
+      [
+        "yellow",
+        "yellow",
+        "teal",
+        "green"
+      ],
+      [
+        "green",
+        "green",
+        "blue",
+        "teal"
+      ],
+      [
+        "orange",
+        "orange",
+        "orange",
+        "pink"
+      ],
+      [
+        "pink",
+        "pink",
+        "yellow",
+        "purple"
+      ],
+      [],
+      [
+        "red",
+        "orange",
+        "pink",
+        "teal"
+      ],
+      [
+        "blue",
+        "purple",
+        "purple",
+        "yellow"
+      ]
+    ]
+  },
+  {
+    "id": 44,
+    "name": "Level 44",
+    "difficulty": "Expert",
+    "optimalMoves": 421,
+    "tubes": [
+      [
+        "red",
+        "purple",
+        "purple",
+        "teal"
+      ],
+      [
+        "blue",
+        "red",
+        "purple"
+      ],
+      [
+        "green",
+        "green",
+        "blue"
+      ],
+      [
+        "yellow",
+        "brown"
+      ],
+      [
+        "purple",
+        "brown"
+      ],
+      [
+        "orange",
+        "red",
+        "blue"
+      ],
+      [
+        "pink",
+        "pink",
+        "pink",
+        "teal"
+      ],
+      [
+        "teal",
+        "teal",
+        "green",
+        "red"
+      ],
+      [
+        "brown",
+        "green",
+        "blue"
+      ],
+      [
+        "yellow",
+        "yellow",
+        "yellow",
+        "brown"
+      ],
+      [
+        "orange",
+        "orange",
+        "orange",
+        "pink"
+      ]
+    ]
+  },
+  {
+    "id": 45,
+    "name": "Level 45",
+    "difficulty": "Expert",
+    "optimalMoves": 426,
+    "tubes": [
+      [],
+      [
+        "blue",
+        "green"
+      ],
+      [
+        "green",
+        "red",
+        "green"
+      ],
+      [
+        "yellow",
+        "yellow",
+        "blue",
+        "red"
+      ],
+      [
+        "purple",
+        "purple",
+        "red",
+        "orange"
+      ],
+      [
+        "teal",
+        "red",
+        "green"
+      ],
+      [
+        "pink",
+        "pink",
+        "orange",
+        "blue"
+      ],
+      [
+        "teal",
+        "teal",
+        "teal",
+        "purple"
+      ],
+      [
+        "yellow",
+        "yellow",
+        "pink",
+        "purple"
+      ],
+      [
+        "orange",
+        "orange",
+        "pink",
+        "blue"
+      ]
+    ]
+  },
+  {
+    "id": 46,
+    "name": "Level 46",
+    "difficulty": "Expert",
+    "optimalMoves": 430,
+    "tubes": [
+      [],
+      [
+        "blue",
+        "orange",
+        "brown",
+        "red"
+      ],
+      [
+        "teal",
+        "pink",
+        "red",
+        "green"
+      ],
+      [
+        "yellow",
+        "yellow",
+        "yellow",
+        "purple"
+      ],
+      [
+        "purple",
+        "purple",
+        "brown",
+        "red"
+      ],
+      [
+        "orange",
+        "orange",
+        "orange",
+        "teal"
+      ],
+      [
+        "green"
+      ],
+      [
+        "teal",
+        "pink",
+        "green"
+      ],
+      [
+        "brown",
+        "brown",
+        "teal",
+        "green"
+      ],
+      [
+        "blue",
+        "blue",
+        "yellow",
+        "blue"
+      ],
+      [
+        "pink",
+        "pink",
+        "purple",
+        "red"
+      ]
+    ]
+  },
+  {
+    "id": 47,
+    "name": "Level 47",
+    "difficulty": "Expert",
+    "optimalMoves": 435,
+    "tubes": [
+      [
+        "red",
+        "red",
+        "brown",
+        "pink"
+      ],
+      [
+        "blue",
+        "green",
+        "blue"
+      ],
+      [],
+      [
+        "yellow",
+        "yellow",
+        "yellow",
+        "purple"
+      ],
+      [
+        "purple",
+        "green",
+        "blue"
+      ],
+      [
+        "orange",
+        "orange",
+        "red",
+        "purple"
+      ],
+      [
+        "pink",
+        "green",
+        "blue"
+      ],
+      [
+        "teal",
+        "brown",
+        "brown",
+        "red"
+      ],
+      [
+        "brown",
+        "yellow",
+        "orange",
+        "green"
+      ],
+      [
+        "pink",
+        "pink",
+        "orange"
+      ],
+      [
+        "teal",
+        "teal",
+        "teal",
+        "purple"
+      ]
+    ]
+  },
+  {
+    "id": 48,
+    "name": "Level 48",
+    "difficulty": "Expert",
+    "optimalMoves": 440,
+    "tubes": [
+      [
+        "red",
+        "red",
+        "red",
+        "green"
+      ],
+      [
+        "blue",
+        "blue",
+        "orange",
+        "brown"
+      ],
+      [
+        "teal",
+        "teal",
+        "pink"
+      ],
+      [
+        "yellow",
+        "yellow",
+        "yellow",
+        "brown"
+      ],
+      [
+        "purple",
+        "purple",
+        "red"
+      ],
+      [
+        "orange",
+        "orange",
+        "orange",
+        "yellow"
+      ],
+      [],
+      [
+        "teal",
+        "pink",
+        "purple",
+        "brown"
+      ],
+      [
+        "brown",
+        "purple",
+        "pink"
+      ],
+      [
+        "green",
+        "green",
+        "blue"
+      ],
+      [
+        "pink",
+        "teal",
+        "green",
+        "blue"
+      ]
+    ]
+  },
+  {
+    "id": 49,
+    "name": "Level 49",
+    "difficulty": "Expert",
+    "optimalMoves": 445,
+    "tubes": [
+      [
+        "red",
+        "orange",
+        "pink",
+        "teal"
+      ],
+      [
+        "blue",
+        "blue",
+        "blue",
+        "pink"
+      ],
+      [],
+      [
+        "yellow",
+        "yellow",
+        "yellow",
+        "blue"
+      ],
+      [
+        "purple",
+        "purple",
+        "purple",
+        "teal"
+      ],
+      [
+        "orange",
+        "orange",
+        "purple",
+        "teal"
+      ],
+      [
+        "pink",
+        "pink",
+        "green",
+        "teal"
+      ],
+      [],
+      [
+        "red",
+        "red",
+        "red",
+        "green"
+      ],
+      [
+        "yellow",
+        "green",
+        "green",
+        "orange"
+      ]
+    ]
+  },
+  {
+    "id": 50,
+    "name": "Level 50",
+    "difficulty": "Expert",
+    "optimalMoves": 450,
+    "tubes": [
+      [
+        "red",
+        "red",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "blue",
+        "blue",
+        "pink"
+      ],
+      [
+        "green",
+        "green",
+        "green",
+        "brown"
+      ],
+      [
+        "purple"
+      ],
+      [
+        "purple"
+      ],
+      [
+        "orange",
+        "red",
+        "pink",
+        "yellow"
+      ],
+      [
+        "pink",
+        "teal",
+        "purple"
+      ],
+      [
+        "teal",
+        "teal",
+        "purple"
+      ],
+      [
+        "brown",
+        "brown",
+        "yellow",
+        "teal"
+      ],
+      [
+        "yellow",
+        "orange",
+        "orange",
+        "yellow"
+      ],
+      [
+        "green",
+        "orange",
+        "brown",
+        "pink"
+      ]
+    ]
+  },
+  {
+    "id": 51,
+    "name": "Level 51",
+    "difficulty": "Master",
+    "optimalMoves": 614,
+    "tubes": [
+      [
+        "yellow",
+        "green",
+        "green",
+        "red"
+      ],
+      [
+        "orange",
+        "orange",
+        "yellow"
+      ],
+      [
+        "teal",
+        "teal",
+        "lime",
+        "green"
+      ],
+      [
+        "yellow",
+        "yellow",
+        "blue",
+        "teal"
+      ],
+      [
+        "red",
+        "blue",
+        "red"
+      ],
+      [
+        "orange",
+        "orange",
+        "lime",
+        "green"
+      ],
+      [
+        "pink",
+        "brown",
+        "brown",
+        "purple"
+      ],
+      [
+        "teal",
+        "red",
+        "brown"
+      ],
+      [],
+      [
+        "lime",
+        "lime",
+        "pink",
+        "blue"
+      ],
+      [
+        "purple",
+        "purple",
+        "brown"
+      ],
+      [
+        "blue",
+        "pink",
+        "pink",
+        "purple"
+      ]
+    ]
+  },
+  {
+    "id": 52,
+    "name": "Level 52",
+    "difficulty": "Master",
+    "optimalMoves": 618,
+    "tubes": [
+      [
+        "red",
+        "teal",
+        "brown"
+      ],
+      [
+        "blue",
+        "blue",
+        "blue",
+        "yellow"
+      ],
+      [
+        "green",
+        "orange",
+        "brown"
+      ],
+      [
+        "yellow",
+        "yellow",
+        "yellow",
+        "orange"
+      ],
+      [
+        "purple",
+        "purple",
+        "lime",
+        "orange"
+      ],
+      [],
+      [
+        "pink",
+        "pink",
+        "pink",
+        "red"
+      ],
+      [
+        "teal",
+        "brown"
+      ],
+      [
+        "brown",
+        "teal",
+        "teal",
+        "orange"
+      ],
+      [
+        "lime",
+        "lime",
+        "blue",
+        "pink"
+      ],
+      [
+        "purple",
+        "red",
+        "red",
+        "lime"
+      ],
+      [
+        "green",
+        "green",
+        "green",
+        "purple"
+      ]
+    ]
+  },
+  {
+    "id": 53,
+    "name": "Level 53",
+    "difficulty": "Master",
+    "optimalMoves": 622,
+    "tubes": [
+      [
+        "red",
+        "red",
+        "red",
+        "yellow"
+      ],
+      [
+        "blue",
+        "blue",
+        "blue",
+        "brown"
+      ],
+      [
+        "green",
+        "green",
+        "yellow",
+        "blue"
+      ],
+      [],
+      [
+        "purple",
+        "pink",
+        "orange",
+        "yellow"
+      ],
+      [
+        "orange",
+        "orange",
+        "green",
+        "lime"
+      ],
+      [
+        "pink",
+        "pink",
+        "orange"
+      ],
+      [
+        "teal",
+        "teal",
+        "pink"
+      ],
+      [
+        "brown",
+        "brown",
+        "yellow"
+      ],
+      [
+        "lime",
+        "lime",
+        "lime",
+        "red"
+      ],
+      [
+        "purple",
+        "purple",
+        "purple",
+        "green"
+      ],
+      [
+        "teal",
+        "teal",
+        "brown"
+      ]
+    ]
+  },
+  {
+    "id": 54,
+    "name": "Level 54",
+    "difficulty": "Master",
+    "optimalMoves": 626,
+    "tubes": [
+      [
+        "red",
+        "red",
+        "yellow"
+      ],
+      [
+        "blue",
+        "blue",
+        "blue",
+        "lime"
+      ],
+      [
+        "green",
+        "yellow",
+        "brown"
+      ],
+      [],
+      [
+        "purple",
+        "purple",
+        "purple",
+        "red"
+      ],
+      [
+        "teal",
+        "teal",
+        "teal",
+        "lime"
+      ],
+      [
+        "orange",
+        "orange",
+        "orange",
+        "brown"
+      ],
+      [
+        "teal",
+        "green",
+        "pink",
+        "red"
+      ],
+      [
+        "brown",
+        "yellow",
+        "brown"
+      ],
+      [
+        "lime",
+        "green",
+        "yellow"
+      ],
+      [
+        "orange",
+        "pink",
+        "pink",
+        "lime"
+      ],
+      [
+        "pink",
+        "purple",
+        "green",
+        "blue"
+      ]
+    ]
+  },
+  {
+    "id": 55,
+    "name": "Level 55",
+    "difficulty": "Master",
+    "optimalMoves": 630,
+    "tubes": [
+      [
+        "red",
+        "red",
+        "brown",
+        "purple"
+      ],
+      [
+        "blue",
+        "pink",
+        "teal",
+        "brown"
+      ],
+      [
+        "green",
+        "brown",
+        "purple"
+      ],
+      [
+        "yellow",
+        "yellow",
+        "yellow",
+        "green"
+      ],
+      [],
+      [
+        "orange",
+        "orange",
+        "red",
+        "brown"
+      ],
+      [
+        "pink",
+        "pink",
+        "orange",
+        "red"
+      ],
+      [
+        "teal",
+        "teal",
+        "teal",
+        "green"
+      ],
+      [
+        "purple"
+      ],
+      [
+        "lime",
+        "lime",
+        "lime",
+        "orange"
+      ],
+      [
+        "blue",
+        "blue",
+        "blue",
+        "lime"
+      ],
+      [
+        "yellow",
+        "pink",
+        "green",
+        "purple"
+      ]
+    ]
+  },
+  {
+    "id": 56,
+    "name": "Level 56",
+    "difficulty": "Master",
+    "optimalMoves": 634,
+    "tubes": [
+      [
+        "red",
+        "red",
+        "green",
+        "blue"
+      ],
+      [
+        "blue",
+        "green"
+      ],
+      [],
+      [
+        "yellow",
+        "brown",
+        "brown",
+        "pink"
+      ],
+      [
+        "purple",
+        "purple",
+        "purple",
+        "lime"
+      ],
+      [
+        "orange",
+        "orange",
+        "green"
+      ],
+      [
+        "pink",
+        "purple",
+        "lime"
+      ],
+      [
+        "teal",
+        "teal",
+        "teal",
+        "red"
+      ],
+      [
+        "brown",
+        "brown",
+        "pink",
+        "blue"
+      ],
+      [
+        "lime",
+        "lime",
+        "green",
+        "blue"
+      ],
+      [
+        "pink",
+        "orange",
+        "orange",
+        "red"
+      ],
+      [
+        "yellow",
+        "yellow",
+        "yellow",
+        "teal"
+      ]
+    ]
+  },
+  {
+    "id": 57,
+    "name": "Level 57",
+    "difficulty": "Master",
+    "optimalMoves": 638,
+    "tubes": [
+      [
+        "red"
+      ],
+      [
+        "blue",
+        "blue",
+        "yellow",
+        "brown"
+      ],
+      [
+        "green",
+        "green",
+        "green",
+        "blue"
+      ],
+      [
+        "brown",
+        "brown",
+        "red"
+      ],
+      [
+        "purple",
+        "purple",
+        "purple",
+        "blue"
+      ],
+      [
+        "orange",
+        "pink",
+        "yellow",
+        "pink"
+      ],
+      [
+        "pink",
+        "pink",
+        "brown",
+        "red"
+      ],
+      [
+        "teal",
+        "teal",
+        "lime",
+        "red"
+      ],
+      [],
+      [
+        "lime",
+        "orange",
+        "orange",
+        "purple"
+      ],
+      [
+        "yellow",
+        "yellow",
+        "orange",
+        "green"
+      ],
+      [
+        "lime",
+        "teal",
+        "teal",
+        "lime"
+      ]
+    ]
+  },
+  {
+    "id": 58,
+    "name": "Level 58",
+    "difficulty": "Master",
+    "optimalMoves": 642,
+    "tubes": [
+      [
+        "red",
+        "red",
+        "red",
+        "green"
+      ],
+      [
+        "blue",
+        "teal",
+        "lime"
+      ],
+      [
+        "yellow",
+        "yellow",
+        "brown",
+        "lime"
+      ],
+      [
+        "yellow",
+        "yellow",
+        "teal",
+        "brown"
+      ],
+      [
+        "purple",
+        "purple",
+        "purple",
+        "pink"
+      ],
+      [
+        "orange",
+        "orange",
+        "orange",
+        "red"
+      ],
+      [
+        "pink",
+        "pink",
+        "lime"
+      ],
+      [
+        "blue",
+        "blue",
+        "pink",
+        "brown"
+      ],
+      [
+        "brown",
+        "lime"
+      ],
+      [],
+      [
+        "orange",
+        "green",
+        "green",
+        "teal"
+      ],
+      [
+        "teal",
+        "blue",
+        "purple",
+        "green"
+      ]
+    ]
+  },
+  {
+    "id": 59,
+    "name": "Level 59",
+    "difficulty": "Master",
+    "optimalMoves": 646,
+    "tubes": [
+      [
+        "lime",
+        "purple",
+        "orange",
+        "blue"
+      ],
+      [],
+      [
+        "orange",
+        "blue"
+      ],
+      [
+        "yellow",
+        "yellow",
+        "red",
+        "green"
+      ],
+      [
+        "purple",
+        "purple",
+        "purple",
+        "pink"
+      ],
+      [
+        "red",
+        "red",
+        "red",
+        "yellow"
+      ],
+      [
+        "pink",
+        "pink",
+        "pink",
+        "blue"
+      ],
+      [
+        "teal",
+        "teal",
+        "green"
+      ],
+      [
+        "brown",
+        "brown",
+        "brown",
+        "teal"
+      ],
+      [
+        "lime",
+        "lime",
+        "lime",
+        "green"
+      ],
+      [
+        "brown",
+        "yellow",
+        "teal",
+        "orange"
+      ],
+      [
+        "orange",
+        "green",
+        "blue"
+      ]
+    ]
+  },
+  {
+    "id": 60,
+    "name": "Level 60",
+    "difficulty": "Master",
+    "optimalMoves": 650,
+    "tubes": [
+      [
+        "red",
+        "red",
+        "pink"
+      ],
+      [
+        "blue",
+        "purple",
+        "orange",
+        "blue"
+      ],
+      [
+        "green",
+        "green",
+        "yellow",
+        "teal"
+      ],
+      [
+        "yellow",
+        "yellow",
+        "teal"
+      ],
+      [
+        "teal",
+        "pink",
+        "red"
+      ],
+      [
+        "orange",
+        "orange",
+        "orange",
+        "brown"
+      ],
+      [],
+      [
+        "blue",
+        "teal",
+        "red",
+        "pink"
+      ],
+      [
+        "brown",
+        "brown",
+        "brown",
+        "green"
+      ],
+      [
+        "lime",
+        "lime",
+        "lime",
+        "purple"
+      ],
+      [
+        "purple",
+        "blue",
+        "pink"
+      ],
+      [
+        "lime",
+        "purple",
+        "green",
+        "yellow"
+      ]
+    ]
+  },
+  {
+    "id": 61,
+    "name": "Level 61",
+    "difficulty": "Master",
+    "optimalMoves": 654,
+    "tubes": [
+      [
+        "teal",
+        "teal",
+        "teal",
+        "orange"
+      ],
+      [
+        "blue",
+        "blue",
+        "blue",
+        "yellow"
+      ],
+      [
+        "green",
+        "green",
+        "brown",
+        "red"
+      ],
+      [
+        "yellow",
+        "yellow",
+        "brown",
+        "blue"
+      ],
+      [
+        "purple",
+        "purple",
+        "purple",
+        "green"
+      ],
+      [
+        "orange",
+        "orange",
+        "orange",
+        "brown"
+      ],
+      [
+        "pink",
+        "pink",
+        "pink",
+        "purple"
+      ],
+      [],
+      [],
+      [
+        "lime",
+        "lime",
+        "lime",
+        "brown"
+      ],
+      [
+        "lime",
+        "pink",
+        "yellow",
+        "green"
+      ],
+      [
+        "red",
+        "red",
+        "red",
+        "teal"
+      ]
+    ]
+  },
+  {
+    "id": 62,
+    "name": "Level 62",
+    "difficulty": "Master",
+    "optimalMoves": 658,
+    "tubes": [
+      [
+        "red",
+        "red",
+        "red",
+        "blue"
+      ],
+      [
+        "purple",
+        "green",
+        "pink"
+      ],
+      [
+        "green",
+        "orange",
+        "teal",
+        "pink"
+      ],
+      [
+        "yellow",
+        "yellow",
+        "teal",
+        "pink"
+      ],
+      [
+        "purple",
+        "purple",
+        "purple",
+        "red"
+      ],
+      [
+        "orange",
+        "lime",
+        "orange",
+        "teal"
+      ],
+      [
+        "pink"
+      ],
+      [],
+      [
+        "brown",
+        "brown",
+        "brown",
+        "lime"
+      ],
+      [
+        "lime",
+        "green",
+        "yellow",
+        "orange"
+      ],
+      [
+        "yellow",
+        "lime",
+        "brown",
+        "blue"
+      ],
+      [
+        "blue",
+        "blue",
+        "green",
+        "teal"
+      ]
+    ]
+  },
+  {
+    "id": 63,
+    "name": "Level 63",
+    "difficulty": "Master",
+    "optimalMoves": 662,
+    "tubes": [
+      [
+        "red",
+        "red",
+        "red",
+        "lime"
+      ],
+      [
+        "blue",
+        "blue",
+        "green",
+        "blue"
+      ],
+      [],
+      [
+        "lime",
+        "pink",
+        "pink",
+        "purple"
+      ],
+      [
+        "purple",
+        "green",
+        "yellow"
+      ],
+      [
+        "orange",
+        "orange",
+        "blue",
+        "purple"
+      ],
+      [
+        "pink",
+        "pink",
+        "teal"
+      ],
+      [
+        "teal",
+        "teal",
+        "green",
+        "yellow"
+      ],
+      [
+        "brown",
+        "brown",
+        "brown",
+        "green"
+      ],
+      [
+        "lime",
+        "lime",
+        "orange",
+        "teal"
+      ],
+      [
+        "red",
+        "yellow"
+      ],
+      [
+        "yellow",
+        "brown",
+        "purple",
+        "orange"
+      ]
+    ]
+  },
+  {
+    "id": 64,
+    "name": "Level 64",
+    "difficulty": "Master",
+    "optimalMoves": 666,
+    "tubes": [
+      [
+        "red",
+        "pink"
+      ],
+      [
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "green",
+        "green",
+        "green",
+        "yellow"
+      ],
+      [
+        "yellow",
+        "brown",
+        "brown",
+        "purple"
+      ],
+      [
+        "yellow",
+        "pink"
+      ],
+      [
+        "orange",
+        "orange",
+        "orange",
+        "teal"
+      ],
+      [
+        "pink",
+        "blue",
+        "yellow",
+        "red"
+      ],
+      [
+        "teal",
+        "teal",
+        "teal",
+        "brown"
+      ],
+      [
+        "brown",
+        "red"
+      ],
+      [
+        "lime",
+        "lime",
+        "lime",
+        "purple"
+      ],
+      [
+        "green",
+        "orange",
+        "lime"
+      ],
+      [
+        "purple",
+        "purple",
+        "blue",
+        "pink"
+      ]
+    ]
+  },
+  {
+    "id": 65,
+    "name": "Level 65",
+    "difficulty": "Master",
+    "optimalMoves": 670,
+    "tubes": [
+      [
+        "red",
+        "red",
+        "brown",
+        "yellow"
+      ],
+      [
+        "blue",
+        "pink",
+        "lime",
+        "brown"
+      ],
+      [
+        "green",
+        "green",
+        "green",
+        "blue"
+      ],
+      [
+        "yellow",
+        "yellow",
+        "yellow",
+        "lime"
+      ],
+      [
+        "purple",
+        "purple",
+        "purple",
+        "pink"
+      ],
+      [],
+      [
+        "pink",
+        "pink",
+        "green",
+        "teal"
+      ],
+      [
+        "teal",
+        "teal",
+        "lime",
+        "orange"
+      ],
+      [
+        "brown",
+        "teal",
+        "blue",
+        "orange"
+      ],
+      [
+        "lime",
+        "orange"
+      ],
+      [
+        "red",
+        "blue",
+        "orange"
+      ],
+      [
+        "red",
+        "purple",
+        "brown"
+      ]
+    ]
+  },
+  {
+    "id": 66,
+    "name": "Level 66",
+    "difficulty": "Master",
+    "optimalMoves": 674,
+    "tubes": [
+      [
+        "red",
+        "teal",
+        "orange"
+      ],
+      [
+        "blue",
+        "blue",
+        "blue",
+        "green"
+      ],
+      [
+        "green",
+        "green",
+        "green",
+        "lime"
+      ],
+      [
+        "yellow",
+        "purple"
+      ],
+      [
+        "brown",
+        "blue",
+        "red"
+      ],
+      [
+        "orange",
+        "purple",
+        "yellow"
+      ],
+      [
+        "pink",
+        "purple",
+        "red",
+        "orange"
+      ],
+      [
+        "teal",
+        "yellow",
+        "yellow",
+        "teal"
+      ],
+      [
+        "brown",
+        "brown",
+        "brown",
+        "pink"
+      ],
+      [
+        "lime",
+        "lime",
+        "lime",
+        "teal"
+      ],
+      [
+        "purple",
+        "orange"
+      ],
+      [
+        "pink",
+        "pink",
+        "red"
+      ]
+    ]
+  },
+  {
+    "id": 67,
+    "name": "Level 67",
+    "difficulty": "Master",
+    "optimalMoves": 678,
+    "tubes": [
+      [
+        "red",
+        "red",
+        "green",
+        "red"
+      ],
+      [],
+      [
+        "green",
+        "green",
+        "green",
+        "orange"
+      ],
+      [
+        "yellow",
+        "lime"
+      ],
+      [
+        "purple",
+        "purple",
+        "red",
+        "pink"
+      ],
+      [
+        "orange",
+        "yellow",
+        "pink",
+        "lime"
+      ],
+      [
+        "pink",
+        "blue"
+      ],
+      [
+        "teal",
+        "teal",
+        "yellow",
+        "blue"
+      ],
+      [
+        "brown",
+        "orange",
+        "orange",
+        "teal"
+      ],
+      [
+        "lime",
+        "lime",
+        "blue",
+        "yellow"
+      ],
+      [
+        "purple",
+        "purple",
+        "teal",
+        "blue"
+      ],
+      [
+        "brown",
+        "brown",
+        "brown",
+        "pink"
+      ]
+    ]
+  },
+  {
+    "id": 68,
+    "name": "Level 68",
+    "difficulty": "Master",
+    "optimalMoves": 682,
+    "tubes": [
+      [
+        "red",
+        "red",
+        "red",
+        "green"
+      ],
+      [
+        "blue",
+        "green",
+        "yellow",
+        "lime"
+      ],
+      [
+        "green",
+        "green",
+        "yellow",
+        "teal"
+      ],
+      [
+        "yellow",
+        "brown",
+        "lime"
+      ],
+      [
+        "purple",
+        "purple",
+        "teal",
+        "yellow"
+      ],
+      [
+        "orange",
+        "orange",
+        "orange",
+        "purple"
+      ],
+      [
+        "pink",
+        "pink",
+        "pink",
+        "orange"
+      ],
+      [
+        "teal",
+        "lime"
+      ],
+      [
+        "brown",
+        "brown",
+        "brown",
+        "lime"
+      ],
+      [
+        "teal",
+        "purple",
+        "red"
+      ],
+      [],
+      [
+        "blue",
+        "blue",
+        "blue",
+        "pink"
+      ]
+    ]
+  },
+  {
+    "id": 69,
+    "name": "Level 69",
+    "difficulty": "Master",
+    "optimalMoves": 686,
+    "tubes": [
+      [],
+      [
+        "lime",
+        "yellow",
+        "green",
+        "brown"
+      ],
+      [
+        "green",
+        "green",
+        "orange",
+        "pink"
+      ],
+      [
+        "yellow",
+        "yellow",
+        "yellow",
+        "red"
+      ],
+      [
+        "purple",
+        "purple",
+        "teal",
+        "blue"
+      ],
+      [
+        "orange",
+        "orange",
+        "pink"
+      ],
+      [
+        "pink",
+        "red"
+      ],
+      [
+        "teal",
+        "teal",
+        "green",
+        "brown"
+      ],
+      [
+        "brown",
+        "brown",
+        "red"
+      ],
+      [
+        "lime",
+        "blue",
+        "pink",
+        "purple"
+      ],
+      [
+        "blue",
+        "blue",
+        "purple",
+        "red"
+      ],
+      [
+        "lime",
+        "lime",
+        "teal",
+        "orange"
+      ]
+    ]
+  },
+  {
+    "id": 70,
+    "name": "Level 70",
+    "difficulty": "Master",
+    "optimalMoves": 690,
+    "tubes": [
+      [
+        "red",
+        "red",
+        "orange",
+        "pink"
+      ],
+      [
+        "blue",
+        "pink",
+        "lime",
+        "purple"
+      ],
+      [
+        "green",
+        "lime",
+        "green"
+      ],
+      [
+        "yellow",
+        "yellow",
+        "red",
+        "brown"
+      ],
+      [
+        "purple",
+        "purple",
+        "lime",
+        "green"
+      ],
+      [
+        "orange",
+        "orange",
+        "red",
+        "pink"
+      ],
+      [
+        "green"
+      ],
+      [
+        "teal",
+        "teal",
+        "teal",
+        "blue"
+      ],
+      [
+        "brown",
+        "brown",
+        "brown",
+        "purple"
+      ],
+      [],
+      [
+        "orange",
+        "lime",
+        "teal",
+        "blue"
+      ],
+      [
+        "yellow",
+        "yellow",
+        "blue",
+        "pink"
+      ]
+    ]
+  },
+  {
+    "id": 71,
+    "name": "Level 71",
+    "difficulty": "Master",
+    "optimalMoves": 694,
+    "tubes": [
+      [
+        "green",
+        "green",
+        "green",
+        "blue"
+      ],
+      [],
+      [],
+      [
+        "yellow",
+        "yellow",
+        "yellow",
+        "purple"
+      ],
+      [
+        "purple",
+        "purple",
+        "red",
+        "teal"
+      ],
+      [
+        "orange",
+        "purple",
+        "teal",
+        "blue"
+      ],
+      [
+        "pink",
+        "pink",
+        "pink",
+        "brown"
+      ],
+      [
+        "teal",
+        "teal",
+        "green",
+        "red"
+      ],
+      [
+        "brown",
+        "brown",
+        "red",
+        "blue"
+      ],
+      [
+        "lime",
+        "lime",
+        "orange",
+        "blue"
+      ],
+      [
+        "pink",
+        "orange",
+        "brown",
+        "red"
+      ],
+      [
+        "lime",
+        "lime",
+        "orange",
+        "yellow"
+      ]
+    ]
+  },
+  {
+    "id": 72,
+    "name": "Level 72",
+    "difficulty": "Master",
+    "optimalMoves": 698,
+    "tubes": [
+      [
+        "red",
+        "red",
+        "teal",
+        "green"
+      ],
+      [
+        "blue",
+        "blue",
+        "brown",
+        "teal"
+      ],
+      [],
+      [
+        "yellow",
+        "yellow",
+        "blue"
+      ],
+      [
+        "purple",
+        "purple",
+        "purple",
+        "pink"
+      ],
+      [
+        "orange",
+        "lime",
+        "teal"
+      ],
+      [
+        "pink",
+        "pink",
+        "pink",
+        "green"
+      ],
+      [
+        "orange",
+        "yellow",
+        "green"
+      ],
+      [
+        "brown",
+        "brown",
+        "green"
+      ],
+      [
+        "lime",
+        "lime",
+        "lime",
+        "purple"
+      ],
+      [
+        "orange",
+        "teal",
+        "yellow",
+        "brown"
+      ],
+      [
+        "red",
+        "red",
+        "orange",
+        "blue"
+      ]
+    ]
+  },
+  {
+    "id": 73,
+    "name": "Level 73",
+    "difficulty": "Master",
+    "optimalMoves": 702,
+    "tubes": [
+      [
+        "red",
+        "red",
+        "orange",
+        "lime"
+      ],
+      [
+        "blue",
+        "brown",
+        "brown",
+        "red"
+      ],
+      [
+        "green",
+        "green",
+        "green",
+        "teal"
+      ],
+      [
+        "blue",
+        "blue",
+        "blue",
+        "yellow"
+      ],
+      [
+        "purple",
+        "purple",
+        "orange",
+        "teal"
+      ],
+      [],
+      [
+        "pink",
+        "pink",
+        "brown",
+        "yellow"
+      ],
+      [
+        "teal",
+        "yellow"
+      ],
+      [
+        "lime",
+        "green",
+        "red",
+        "purple"
+      ],
+      [
+        "lime",
+        "lime",
+        "orange",
+        "teal"
+      ],
+      [
+        "pink",
+        "pink",
+        "purple",
+        "brown"
+      ],
+      [
+        "yellow",
+        "orange"
+      ]
+    ]
+  },
+  {
+    "id": 74,
+    "name": "Level 74",
+    "difficulty": "Master",
+    "optimalMoves": 706,
+    "tubes": [
+      [
+        "red",
+        "red",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "pink",
+        "lime"
+      ],
+      [
+        "green",
+        "green",
+        "red",
+        "blue"
+      ],
+      [
+        "yellow",
+        "green",
+        "green",
+        "brown"
+      ],
+      [
+        "purple",
+        "purple",
+        "purple",
+        "brown"
+      ],
+      [
+        "orange",
+        "orange",
+        "orange",
+        "yellow"
+      ],
+      [
+        "pink",
+        "orange",
+        "blue",
+        "lime"
+      ],
+      [
+        "teal",
+        "yellow",
+        "yellow",
+        "brown"
+      ],
+      [],
+      [
+        "lime"
+      ],
+      [
+        "purple",
+        "pink",
+        "pink",
+        "lime"
+      ],
+      [
+        "teal",
+        "teal",
+        "teal",
+        "brown"
+      ]
+    ]
+  },
+  {
+    "id": 75,
+    "name": "Level 75",
+    "difficulty": "Master",
+    "optimalMoves": 710,
+    "tubes": [
+      [],
+      [
+        "blue",
+        "blue",
+        "blue",
+        "pink"
+      ],
+      [
+        "teal",
+        "teal",
+        "yellow",
+        "red"
+      ],
+      [],
+      [
+        "purple",
+        "purple",
+        "green",
+        "orange"
+      ],
+      [
+        "orange",
+        "orange",
+        "yellow",
+        "red"
+      ],
+      [
+        "pink",
+        "pink",
+        "pink",
+        "yellow"
+      ],
+      [
+        "teal",
+        "teal",
+        "yellow",
+        "green"
+      ],
+      [
+        "brown",
+        "purple",
+        "green",
+        "red"
+      ],
+      [
+        "lime",
+        "lime",
+        "purple",
+        "brown"
+      ],
+      [
+        "blue",
+        "brown",
+        "brown",
+        "red"
+      ],
+      [
+        "lime",
+        "lime",
+        "green",
+        "orange"
+      ]
+    ]
+  },
+  {
+    "id": 76,
+    "name": "Level 76",
+    "difficulty": "Master",
+    "optimalMoves": 714,
+    "tubes": [
+      [
+        "red",
+        "red",
+        "blue",
+        "purple"
+      ],
+      [],
+      [
+        "green",
+        "green",
+        "green",
+        "teal"
+      ],
+      [
+        "yellow",
+        "lime",
+        "lime",
+        "blue"
+      ],
+      [
+        "yellow",
+        "teal",
+        "teal",
+        "purple"
+      ],
+      [
+        "orange",
+        "blue",
+        "purple"
+      ],
+      [
+        "pink",
+        "pink",
+        "yellow",
+        "orange"
+      ],
+      [
+        "purple"
+      ],
+      [
+        "brown",
+        "brown",
+        "brown",
+        "orange"
+      ],
+      [
+        "lime",
+        "lime",
+        "brown",
+        "orange"
+      ],
+      [
+        "pink",
+        "pink",
+        "green",
+        "blue"
+      ],
+      [
+        "red",
+        "red",
+        "yellow",
+        "teal"
+      ]
+    ]
+  },
+  {
+    "id": 77,
+    "name": "Level 77",
+    "difficulty": "Master",
+    "optimalMoves": 718,
+    "tubes": [
+      [
+        "red",
+        "red",
+        "brown",
+        "blue"
+      ],
+      [],
+      [
+        "green",
+        "green",
+        "green",
+        "blue"
+      ],
+      [],
+      [
+        "orange",
+        "orange",
+        "pink",
+        "yellow"
+      ],
+      [
+        "orange",
+        "orange",
+        "green",
+        "yellow"
+      ],
+      [
+        "pink",
+        "pink",
+        "teal",
+        "pink"
+      ],
+      [
+        "teal",
+        "teal",
+        "teal",
+        "purple"
+      ],
+      [
+        "brown",
+        "brown",
+        "blue",
+        "yellow"
+      ],
+      [
+        "red",
+        "brown",
+        "red",
+        "lime"
+      ],
+      [
+        "purple",
+        "purple",
+        "blue",
+        "yellow"
+      ],
+      [
+        "lime",
+        "lime",
+        "lime",
+        "purple"
+      ]
+    ]
+  },
+  {
+    "id": 78,
+    "name": "Level 78",
+    "difficulty": "Master",
+    "optimalMoves": 722,
+    "tubes": [
+      [
+        "red",
+        "red",
+        "red",
+        "pink"
+      ],
+      [
+        "blue",
+        "blue",
+        "blue",
+        "green"
+      ],
+      [
+        "green",
+        "green",
+        "green",
+        "orange"
+      ],
+      [
+        "teal"
+      ],
+      [
+        "purple",
+        "pink",
+        "yellow",
+        "teal"
+      ],
+      [
+        "orange",
+        "orange",
+        "orange",
+        "red"
+      ],
+      [
+        "pink",
+        "yellow",
+        "teal"
+      ],
+      [],
+      [
+        "brown",
+        "brown",
+        "purple",
+        "teal"
+      ],
+      [
+        "lime",
+        "lime",
+        "lime",
+        "yellow"
+      ],
+      [
+        "lime",
+        "pink",
+        "yellow",
+        "purple"
+      ],
+      [
+        "brown",
+        "brown",
+        "purple",
+        "blue"
+      ]
+    ]
+  },
+  {
+    "id": 79,
+    "name": "Level 79",
+    "difficulty": "Master",
+    "optimalMoves": 726,
+    "tubes": [
+      [
+        "blue",
+        "yellow",
+        "brown"
+      ],
+      [
+        "blue",
+        "blue",
+        "blue",
+        "purple"
+      ],
+      [
+        "green",
+        "green",
+        "green",
+        "orange"
+      ],
+      [
+        "yellow",
+        "teal",
+        "teal",
+        "lime"
+      ],
+      [
+        "purple",
+        "purple",
+        "orange",
+        "brown"
+      ],
+      [
+        "orange",
+        "orange",
+        "brown"
+      ],
+      [
+        "pink",
+        "pink",
+        "pink",
+        "purple"
+      ],
+      [
+        "pink",
+        "brown"
+      ],
+      [],
+      [
+        "lime",
+        "lime",
+        "lime",
+        "yellow"
+      ],
+      [
+        "red",
+        "red",
+        "teal",
+        "green"
+      ],
+      [
+        "teal",
+        "red",
+        "red",
+        "yellow"
+      ]
+    ]
+  },
+  {
+    "id": 80,
+    "name": "Level 80",
+    "difficulty": "Master",
+    "optimalMoves": 730,
+    "tubes": [
+      [
+        "green",
+        "red"
+      ],
+      [
+        "blue",
+        "blue",
+        "blue",
+        "brown"
+      ],
+      [
+        "green",
+        "purple",
+        "yellow",
+        "lime"
+      ],
+      [
+        "yellow",
+        "yellow",
+        "yellow",
+        "lime"
+      ],
+      [
+        "purple",
+        "pink",
+        "green"
+      ],
+      [
+        "orange",
+        "green",
+        "red",
+        "brown"
+      ],
+      [
+        "pink",
+        "pink",
+        "orange",
+        "lime"
+      ],
+      [
+        "teal",
+        "teal",
+        "purple",
+        "blue"
+      ],
+      [
+        "brown",
+        "brown",
+        "red"
+      ],
+      [],
+      [
+        "teal",
+        "teal",
+        "pink",
+        "purple"
+      ],
+      [
+        "orange",
+        "orange",
+        "lime",
+        "red"
+      ]
+    ]
+  },
+  {
+    "id": 81,
+    "name": "Level 81",
+    "difficulty": "Master",
+    "optimalMoves": 734,
+    "tubes": [
+      [
+        "red",
+        "lime",
+        "purple",
+        "lime"
+      ],
+      [
+        "green",
+        "green",
+        "brown",
+        "blue"
+      ],
+      [
+        "green",
+        "green",
+        "yellow",
+        "blue"
+      ],
+      [
+        "yellow",
+        "yellow",
+        "pink"
+      ],
+      [
+        "purple",
+        "purple",
+        "yellow",
+        "purple"
+      ],
+      [
+        "orange",
+        "orange",
+        "orange",
+        "teal"
+      ],
+      [
+        "pink"
+      ],
+      [
+        "teal",
+        "teal",
+        "teal",
+        "blue"
+      ],
+      [
+        "brown",
+        "brown",
+        "brown",
+        "lime"
+      ],
+      [
+        "lime",
+        "blue",
+        "pink"
+      ],
+      [
+        "red",
+        "red",
+        "red",
+        "orange"
+      ],
+      [
+        "pink"
+      ]
+    ]
+  },
+  {
+    "id": 82,
+    "name": "Level 82",
+    "difficulty": "Master",
+    "optimalMoves": 738,
+    "tubes": [
+      [
+        "red",
+        "red",
+        "red",
+        "brown"
+      ],
+      [
+        "blue",
+        "blue",
+        "blue",
+        "teal"
+      ],
+      [
+        "green",
+        "green",
+        "pink",
+        "brown"
+      ],
+      [
+        "yellow",
+        "purple",
+        "purple",
+        "red"
+      ],
+      [
+        "purple",
+        "orange",
+        "lime",
+        "teal"
+      ],
+      [
+        "orange",
+        "orange",
+        "blue",
+        "teal"
+      ],
+      [
+        "pink",
+        "pink",
+        "pink",
+        "orange"
+      ],
+      [],
+      [],
+      [
+        "lime",
+        "lime",
+        "purple",
+        "brown"
+      ],
+      [
+        "green",
+        "lime",
+        "brown",
+        "teal"
+      ],
+      [
+        "yellow",
+        "yellow",
+        "yellow",
+        "green"
+      ]
+    ]
+  },
+  {
+    "id": 83,
+    "name": "Level 83",
+    "difficulty": "Master",
+    "optimalMoves": 742,
+    "tubes": [
+      [
+        "red",
+        "red",
+        "red",
+        "orange"
+      ],
+      [],
+      [
+        "green",
+        "green",
+        "teal",
+        "pink"
+      ],
+      [],
+      [
+        "purple",
+        "purple",
+        "green",
+        "blue"
+      ],
+      [
+        "yellow",
+        "yellow",
+        "blue",
+        "yellow"
+      ],
+      [
+        "pink",
+        "pink",
+        "pink",
+        "orange"
+      ],
+      [
+        "teal",
+        "teal",
+        "green",
+        "yellow"
+      ],
+      [
+        "brown",
+        "brown",
+        "orange",
+        "blue"
+      ],
+      [
+        "lime",
+        "lime",
+        "lime",
+        "teal"
+      ],
+      [
+        "purple",
+        "purple",
+        "orange",
+        "brown"
+      ],
+      [
+        "lime",
+        "red",
+        "brown",
+        "blue"
+      ]
+    ]
+  },
+  {
+    "id": 84,
+    "name": "Level 84",
+    "difficulty": "Master",
+    "optimalMoves": 746,
+    "tubes": [
+      [
+        "red",
+        "purple",
+        "purple",
+        "green"
+      ],
+      [
+        "teal",
+        "brown"
+      ],
+      [],
+      [
+        "yellow",
+        "yellow",
+        "lime",
+        "green"
+      ],
+      [
+        "purple",
+        "teal",
+        "brown"
+      ],
+      [
+        "red",
+        "red",
+        "green"
+      ],
+      [
+        "pink",
+        "pink",
+        "blue",
+        "green"
+      ],
+      [
+        "teal",
+        "lime",
+        "yellow",
+        "pink"
+      ],
+      [
+        "brown",
+        "blue",
+        "lime",
+        "red"
+      ],
+      [
+        "lime",
+        "orange",
+        "orange",
+        "purple"
+      ],
+      [
+        "blue",
+        "orange",
+        "orange",
+        "blue"
+      ],
+      [
+        "pink",
+        "yellow",
+        "teal",
+        "brown"
+      ]
+    ]
+  },
+  {
+    "id": 85,
+    "name": "Level 85",
+    "difficulty": "Master",
+    "optimalMoves": 750,
+    "tubes": [
+      [],
+      [
+        "blue",
+        "red"
+      ],
+      [
+        "green",
+        "teal",
+        "pink",
+        "brown"
+      ],
+      [
+        "yellow",
+        "yellow",
+        "yellow",
+        "teal"
+      ],
+      [
+        "purple",
+        "lime",
+        "lime",
+        "blue"
+      ],
+      [
+        "orange",
+        "orange",
+        "brown",
+        "pink"
+      ],
+      [
+        "pink",
+        "blue",
+        "red"
+      ],
+      [
+        "teal",
+        "purple",
+        "red"
+      ],
+      [
+        "brown",
+        "brown",
+        "purple",
+        "red"
+      ],
+      [
+        "lime",
+        "lime",
+        "purple",
+        "blue"
+      ],
+      [
+        "teal",
+        "orange",
+        "orange",
+        "pink"
+      ],
+      [
+        "green",
+        "green",
+        "green",
+        "yellow"
+      ]
+    ]
+  },
+  {
+    "id": 86,
+    "name": "Level 86",
+    "difficulty": "Master",
+    "optimalMoves": 754,
+    "tubes": [
+      [
+        "red",
+        "red",
+        "brown",
+        "red"
+      ],
+      [
+        "lime",
+        "teal",
+        "teal",
+        "purple"
+      ],
+      [
+        "green",
+        "green",
+        "lime",
+        "teal"
+      ],
+      [
+        "yellow",
+        "red"
+      ],
+      [],
+      [
+        "orange",
+        "orange",
+        "orange",
+        "blue"
+      ],
+      [
+        "pink",
+        "green",
+        "green",
+        "brown"
+      ],
+      [
+        "purple",
+        "purple",
+        "blue",
+        "purple"
+      ],
+      [
+        "brown",
+        "brown",
+        "blue"
+      ],
+      [
+        "lime",
+        "lime",
+        "teal"
+      ],
+      [
+        "pink",
+        "pink",
+        "pink",
+        "orange"
+      ],
+      [
+        "yellow",
+        "yellow",
+        "yellow",
+        "blue"
+      ]
+    ]
+  },
+  {
+    "id": 87,
+    "name": "Level 87",
+    "difficulty": "Master",
+    "optimalMoves": 758,
+    "tubes": [
+      [
+        "red",
+        "red",
+        "red",
+        "brown"
+      ],
+      [
+        "blue",
+        "yellow",
+        "pink"
+      ],
+      [
+        "green",
+        "green",
+        "lime",
+        "teal"
+      ],
+      [
+        "yellow",
+        "yellow",
+        "lime",
+        "green"
+      ],
+      [
+        "purple",
+        "purple",
+        "purple",
+        "blue"
+      ],
+      [
+        "orange",
+        "orange",
+        "green"
+      ],
+      [],
+      [
+        "teal",
+        "teal",
+        "teal",
+        "pink"
+      ],
+      [
+        "brown",
+        "brown",
+        "purple",
+        "pink"
+      ],
+      [
+        "lime",
+        "brown"
+      ],
+      [
+        "orange",
+        "orange",
+        "yellow",
+        "red"
+      ],
+      [
+        "blue",
+        "lime",
+        "blue",
+        "pink"
+      ]
+    ]
+  },
+  {
+    "id": 88,
+    "name": "Level 88",
+    "difficulty": "Master",
+    "optimalMoves": 762,
+    "tubes": [
+      [
+        "red",
+        "brown",
+        "orange"
+      ],
+      [
+        "orange",
+        "brown",
+        "blue"
+      ],
+      [
+        "green",
+        "green",
+        "green",
+        "red"
+      ],
+      [
+        "lime",
+        "lime",
+        "teal"
+      ],
+      [
+        "purple",
+        "purple",
+        "blue",
+        "purple"
+      ],
+      [],
+      [
+        "pink",
+        "pink",
+        "blue",
+        "orange"
+      ],
+      [
+        "teal",
+        "teal",
+        "purple",
+        "pink"
+      ],
+      [
+        "brown",
+        "blue",
+        "teal"
+      ],
+      [
+        "lime",
+        "lime",
+        "pink",
+        "brown"
+      ],
+      [
+        "yellow",
+        "yellow",
+        "yellow",
+        "orange"
+      ],
+      [
+        "red",
+        "red",
+        "yellow",
+        "green"
+      ]
+    ]
+  },
+  {
+    "id": 89,
+    "name": "Level 89",
+    "difficulty": "Master",
+    "optimalMoves": 766,
+    "tubes": [
+      [
+        "red",
+        "green"
+      ],
+      [],
+      [
+        "brown",
+        "brown",
+        "brown",
+        "blue"
+      ],
+      [
+        "yellow",
+        "yellow",
+        "green",
+        "blue"
+      ],
+      [
+        "purple",
+        "orange",
+        "yellow",
+        "lime"
+      ],
+      [
+        "orange",
+        "lime",
+        "pink",
+        "red"
+      ],
+      [
+        "pink",
+        "pink",
+        "yellow",
+        "teal"
+      ],
+      [
+        "teal",
+        "teal",
+        "red"
+      ],
+      [
+        "brown",
+        "red",
+        "blue"
+      ],
+      [
+        "lime",
+        "lime",
+        "green",
+        "pink"
+      ],
+      [
+        "purple",
+        "purple",
+        "purple",
+        "green"
+      ],
+      [
+        "orange",
+        "orange",
+        "teal",
+        "blue"
+      ]
+    ]
+  },
+  {
+    "id": 90,
+    "name": "Level 90",
+    "difficulty": "Master",
+    "optimalMoves": 770,
+    "tubes": [
+      [
+        "red",
+        "red",
+        "red",
+        "teal"
+      ],
+      [
+        "blue",
+        "brown",
+        "brown",
+        "lime"
+      ],
+      [
+        "green",
+        "green",
+        "green",
+        "blue"
+      ],
+      [
+        "yellow",
+        "purple",
+        "blue"
+      ],
+      [],
+      [
+        "orange",
+        "orange",
+        "orange",
+        "pink"
+      ],
+      [
+        "pink",
+        "pink",
+        "red",
+        "teal"
+      ],
+      [
+        "teal",
+        "teal",
+        "brown"
+      ],
+      [
+        "purple",
+        "lime",
+        "purple"
+      ],
+      [
+        "lime",
+        "lime",
+        "purple"
+      ],
+      [
+        "orange",
+        "green",
+        "blue",
+        "brown"
+      ],
+      [
+        "yellow",
+        "yellow",
+        "yellow",
+        "pink"
+      ]
+    ]
+  },
+  {
+    "id": 91,
+    "name": "Level 91",
+    "difficulty": "Master",
+    "optimalMoves": 774,
+    "tubes": [
+      [
+        "red",
+        "pink",
+        "brown"
+      ],
+      [
+        "blue",
+        "green",
+        "teal"
+      ],
+      [
+        "green",
+        "lime",
+        "red",
+        "yellow"
+      ],
+      [
+        "yellow",
+        "purple",
+        "purple",
+        "lime"
+      ],
+      [
+        "purple",
+        "purple",
+        "red"
+      ],
+      [
+        "orange",
+        "orange",
+        "orange",
+        "blue"
+      ],
+      [
+        "pink",
+        "yellow",
+        "green"
+      ],
+      [
+        "teal",
+        "pink",
+        "brown"
+      ],
+      [
+        "brown",
+        "brown",
+        "green",
+        "red"
+      ],
+      [
+        "lime",
+        "pink",
+        "teal"
+      ],
+      [
+        "orange",
+        "blue",
+        "blue",
+        "lime"
+      ],
+      [
+        "yellow",
+        "teal"
+      ]
+    ]
+  },
+  {
+    "id": 92,
+    "name": "Level 92",
+    "difficulty": "Master",
+    "optimalMoves": 778,
+    "tubes": [
+      [
+        "red",
+        "red",
+        "red",
+        "pink"
+      ],
+      [
+        "blue",
+        "blue",
+        "blue",
+        "lime"
+      ],
+      [
+        "green",
+        "green",
+        "green",
+        "blue"
+      ],
+      [
+        "teal",
+        "teal",
+        "brown"
+      ],
+      [
+        "purple",
+        "purple",
+        "purple",
+        "green"
+      ],
+      [
+        "orange",
+        "orange",
+        "orange",
+        "yellow"
+      ],
+      [
+        "pink",
+        "yellow",
+        "yellow",
+        "purple"
+      ],
+      [
+        "teal",
+        "brown"
+      ],
+      [],
+      [
+        "lime",
+        "pink",
+        "pink",
+        "orange"
+      ],
+      [
+        "lime",
+        "lime",
+        "red",
+        "yellow"
+      ],
+      [
+        "brown",
+        "teal",
+        "brown"
+      ]
+    ]
+  },
+  {
+    "id": 93,
+    "name": "Level 93",
+    "difficulty": "Master",
+    "optimalMoves": 782,
+    "tubes": [
+      [
+        "red",
+        "red",
+        "pink"
+      ],
+      [
+        "blue",
+        "blue",
+        "orange"
+      ],
+      [
+        "green",
+        "green",
+        "green",
+        "yellow"
+      ],
+      [
+        "yellow",
+        "yellow",
+        "green",
+        "lime"
+      ],
+      [
+        "purple",
+        "purple",
+        "purple",
+        "pink"
+      ],
+      [
+        "orange",
+        "orange",
+        "pink"
+      ],
+      [],
+      [
+        "teal",
+        "teal",
+        "brown"
+      ],
+      [
+        "brown",
+        "brown",
+        "yellow",
+        "purple"
+      ],
+      [
+        "lime",
+        "lime",
+        "orange",
+        "brown"
+      ],
+      [
+        "teal",
+        "teal",
+        "red",
+        "pink"
+      ],
+      [
+        "blue",
+        "blue",
+        "lime",
+        "red"
+      ]
+    ]
+  },
+  {
+    "id": 94,
+    "name": "Level 94",
+    "difficulty": "Master",
+    "optimalMoves": 786,
+    "tubes": [
+      [
+        "red",
+        "red",
+        "lime",
+        "brown"
+      ],
+      [
+        "blue",
+        "blue",
+        "green",
+        "yellow"
+      ],
+      [
+        "green",
+        "green",
+        "yellow",
+        "orange"
+      ],
+      [
+        "orange"
+      ],
+      [
+        "purple",
+        "purple",
+        "purple",
+        "yellow"
+      ],
+      [
+        "orange"
+      ],
+      [
+        "blue",
+        "brown",
+        "brown",
+        "purple"
+      ],
+      [
+        "teal",
+        "yellow",
+        "pink",
+        "green"
+      ],
+      [
+        "brown",
+        "teal",
+        "teal",
+        "pink"
+      ],
+      [
+        "lime",
+        "lime",
+        "lime",
+        "blue"
+      ],
+      [
+        "pink",
+        "orange"
+      ],
+      [
+        "red",
+        "red",
+        "teal",
+        "pink"
+      ]
+    ]
+  },
+  {
+    "id": 95,
+    "name": "Level 95",
+    "difficulty": "Master",
+    "optimalMoves": 790,
+    "tubes": [
+      [
+        "red",
+        "red",
+        "purple",
+        "lime"
+      ],
+      [
+        "blue",
+        "red",
+        "brown",
+        "lime"
+      ],
+      [],
+      [
+        "yellow",
+        "yellow",
+        "brown",
+        "pink"
+      ],
+      [
+        "purple",
+        "purple",
+        "purple",
+        "teal"
+      ],
+      [
+        "orange",
+        "red",
+        "pink",
+        "green"
+      ],
+      [
+        "pink",
+        "green"
+      ],
+      [
+        "teal",
+        "teal",
+        "yellow",
+        "green"
+      ],
+      [
+        "brown",
+        "brown",
+        "lime",
+        "pink"
+      ],
+      [
+        "lime",
+        "green"
+      ],
+      [
+        "blue",
+        "blue",
+        "blue",
+        "yellow"
+      ],
+      [
+        "orange",
+        "orange",
+        "orange",
+        "teal"
+      ]
+    ]
+  },
+  {
+    "id": 96,
+    "name": "Level 96",
+    "difficulty": "Master",
+    "optimalMoves": 794,
+    "tubes": [
+      [
+        "green",
+        "brown",
+        "green"
+      ],
+      [
+        "blue",
+        "blue",
+        "blue",
+        "red"
+      ],
+      [
+        "green",
+        "teal",
+        "teal",
+        "pink"
+      ],
+      [
+        "yellow",
+        "yellow",
+        "blue"
+      ],
+      [
+        "purple",
+        "purple",
+        "red",
+        "pink"
+      ],
+      [
+        "orange",
+        "orange",
+        "orange",
+        "lime"
+      ],
+      [
+        "pink",
+        "pink",
+        "red",
+        "purple"
+      ],
+      [],
+      [
+        "brown",
+        "brown",
+        "purple",
+        "brown"
+      ],
+      [
+        "lime",
+        "lime",
+        "lime",
+        "yellow"
+      ],
+      [
+        "orange",
+        "green"
+      ],
+      [
+        "teal",
+        "teal",
+        "yellow",
+        "red"
+      ]
+    ]
+  },
+  {
+    "id": 97,
+    "name": "Level 97",
+    "difficulty": "Master",
+    "optimalMoves": 798,
+    "tubes": [
+      [
+        "blue"
+      ],
+      [
+        "blue"
+      ],
+      [
+        "green",
+        "green",
+        "green",
+        "blue"
+      ],
+      [
+        "yellow",
+        "yellow",
+        "teal",
+        "pink"
+      ],
+      [
+        "purple",
+        "purple",
+        "purple",
+        "lime"
+      ],
+      [
+        "orange",
+        "orange",
+        "pink",
+        "red"
+      ],
+      [
+        "red",
+        "blue"
+      ],
+      [
+        "teal",
+        "teal",
+        "brown",
+        "red"
+      ],
+      [
+        "brown",
+        "brown",
+        "brown",
+        "pink"
+      ],
+      [
+        "lime",
+        "lime",
+        "lime",
+        "teal"
+      ],
+      [
+        "yellow",
+        "yellow",
+        "pink",
+        "red"
+      ],
+      [
+        "orange",
+        "orange",
+        "purple",
+        "green"
+      ]
+    ]
+  },
+  {
+    "id": 98,
+    "name": "Level 98",
+    "difficulty": "Master",
+    "optimalMoves": 802,
+    "tubes": [
+      [
+        "red",
+        "pink",
+        "teal"
+      ],
+      [
+        "blue",
+        "purple",
+        "brown",
+        "teal"
+      ],
+      [
+        "green",
+        "green",
+        "pink"
+      ],
+      [
+        "yellow",
+        "yellow",
+        "teal"
+      ],
+      [
+        "purple",
+        "red",
+        "red",
+        "teal"
+      ],
+      [
+        "orange",
+        "orange",
+        "orange",
+        "blue"
+      ],
+      [
+        "lime",
+        "lime",
+        "lime",
+        "purple"
+      ],
+      [],
+      [
+        "brown",
+        "brown",
+        "red",
+        "yellow"
+      ],
+      [
+        "lime",
+        "blue",
+        "blue",
+        "purple"
+      ],
+      [
+        "green",
+        "green",
+        "yellow"
+      ],
+      [
+        "pink",
+        "pink",
+        "orange",
+        "brown"
+      ]
+    ]
+  },
+  {
+    "id": 99,
+    "name": "Level 99",
+    "difficulty": "Master",
+    "optimalMoves": 806,
+    "tubes": [
+      [
+        "red",
+        "red",
+        "lime"
+      ],
+      [
+        "blue",
+        "blue",
+        "pink",
+        "green"
+      ],
+      [
+        "green",
+        "green",
+        "pink",
+        "orange"
+      ],
+      [
+        "yellow",
+        "orange",
+        "lime",
+        "yellow"
+      ],
+      [
+        "purple",
+        "purple",
+        "purple",
+        "teal"
+      ],
+      [
+        "orange",
+        "red"
+      ],
+      [
+        "brown",
+        "brown",
+        "brown",
+        "pink"
+      ],
+      [
+        "blue",
+        "blue",
+        "green",
+        "orange"
+      ],
+      [
+        "brown",
+        "yellow",
+        "yellow",
+        "lime"
+      ],
+      [],
+      [
+        "purple",
+        "pink",
+        "lime"
+      ],
+      [
+        "teal",
+        "teal",
+        "teal",
+        "red"
+      ]
+    ]
+  },
+  {
+    "id": 100,
+    "name": "Level 100",
+    "difficulty": "Master",
+    "optimalMoves": 810,
+    "tubes": [
+      [
+        "red",
+        "pink",
+        "red",
+        "teal"
+      ],
+      [
+        "blue",
+        "yellow",
+        "pink",
+        "teal"
+      ],
+      [
+        "green",
+        "green",
+        "green",
+        "lime"
+      ],
+      [
+        "yellow",
+        "yellow",
+        "red",
+        "teal"
+      ],
+      [
+        "purple",
+        "red"
+      ],
+      [
+        "orange",
+        "orange",
+        "orange",
+        "lime"
+      ],
+      [
+        "pink",
+        "teal"
+      ],
+      [],
+      [
+        "brown",
+        "lime",
+        "lime",
+        "yellow"
+      ],
+      [
+        "purple",
+        "purple",
+        "purple",
+        "pink"
+      ],
+      [
+        "blue",
+        "blue",
+        "blue",
+        "green"
+      ],
+      [
+        "brown",
+        "brown",
+        "brown",
+        "orange"
+      ]
     ]
   }
 ];

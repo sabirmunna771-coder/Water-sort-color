@@ -26,11 +26,11 @@ export default function WaterBlock({ color, isBottom, isTop, animatePour = false
     // Animate height when pouring
     if (animatePour) {
       if (isShrinking) {
-        heightVal.value = withTiming(0, { duration: 350 });
-        opacityVal.value = withTiming(0, { duration: 300 });
+        heightVal.value = withTiming(0, { duration: 200 });
+        opacityVal.value = withTiming(0, { duration: 150 });
       } else {
-        heightVal.value = withTiming(BLOCK_HEIGHT, { duration: 400 });
-        opacityVal.value = withTiming(1, { duration: 350 });
+        heightVal.value = withTiming(BLOCK_HEIGHT, { duration: 250 });
+        opacityVal.value = withTiming(1, { duration: 200 });
       }
     } else {
       heightVal.value = BLOCK_HEIGHT;

@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { StyleSheet, View, ActivityIndicator } from 'react-native';
+import { SafeAreaProvider } from 'react-native-safe-area-context';
 import { StatusBar } from 'expo-status-bar';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { COLORS } from './src/constants/theme';
@@ -7,6 +8,7 @@ import { LEVELS } from './src/constants/levels';
 import HomeScreen from './src/screens/HomeScreen';
 import LevelSelectScreen from './src/screens/LevelSelectScreen';
 import GameScreen from './src/screens/GameScreen';
+import useGameAudio from './src/hooks/useGameAudio';
 
 // AsyncStorage Keys
 const KEY_HIGHEST_UNLOCKED = '@watercolor_highest_unlocked';
@@ -24,6 +26,11 @@ export default function App() {
   const [completedLevels, setCompletedLevels] = useState([]);
   const [soundEnabled, setSoundEnabled] = useState(true);
   const [hapticsEnabled, setHapticsEnabled] = useState(true);
+
+  // ─── Audio Engine ─────────────────────────────────────────────────────────
+  // Mounted here so BGM persists across Home → LevelSelect → Game screens.
+  const { isMuted, toggleMute, playPourSound, playErrorSound, playWinSound } =
+    useGameAudio({ soundEnabled, hapticsEnabled });
 
   // Load stats from AsyncStorage on launch
   useEffect(() => {
@@ -124,8 +131,9 @@ export default function App() {
   }
 
   return (
-    <View style={styles.container}>
-      <StatusBar style="light" translucent />
+    <SafeAreaProvider>
+      <View style={styles.container}>
+        <StatusBar style="light" translucent />
       
       {currentScreen === 'home' && (
         <HomeScreen
@@ -136,6 +144,8 @@ export default function App() {
           onToggleSound={handleToggleSound}
           onToggleHaptics={handleToggleHaptics}
           highestUnlockedLevel={highestUnlockedLevel}
+          isMuted={isMuted}
+          onToggleMute={toggleMute}
         />
       )}
 
@@ -157,9 +167,15 @@ export default function App() {
           soundEnabled={soundEnabled}
           hapticsEnabled={hapticsEnabled}
           onNextLevelSelect={handleNextLevel}
+          isMuted={isMuted}
+          onToggleMute={toggleMute}
+          playPourSound={playPourSound}
+          playErrorSound={playErrorSound}
+          playWinSound={playWinSound}
         />
       )}
-    </View>
+      </View>
+    </SafeAreaProvider>
   );
 }
 

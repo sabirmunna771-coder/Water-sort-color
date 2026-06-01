@@ -56,16 +56,21 @@ export default function Board({
     );
   };
 
+  // Elevate the row containing the active tube so it renders above the other row on Android/iOS
+  const half = Math.ceil(totalTubes / 2);
+  const isRow1Active = (activePourFromId !== null && activePourFromId < half) || (selectedTubeId !== null && selectedTubeId < half);
+  const isRow2Active = (activePourFromId !== null && activePourFromId >= half) || (selectedTubeId !== null && selectedTubeId >= half);
+
   return (
     <View style={styles.container}>
-      <View style={styles.row}>
+      <View style={[styles.row, { zIndex: isRow1Active ? 10 : 1 }]}>
         {row1.map(renderTubeItem)}
       </View>
-      {row2.length > 0 && (
-        <View style={[styles.row, styles.secondRow]}>
+      {row2.length > 0 ? (
+        <View style={[styles.row, styles.secondRow, { zIndex: isRow2Active ? 10 : 1 }]}>
           {row2.map(renderTubeItem)}
         </View>
-      )}
+      ) : null}
     </View>
   );
 }
